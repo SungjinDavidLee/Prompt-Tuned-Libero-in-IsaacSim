@@ -1,0 +1,370 @@
+{
+  "benchmark": {
+    "label": "v13_base_50ep",
+    "tasks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "episodes_per_task": 50,
+    "expected_total_episodes": 500,
+    "observed_total_episodes": 500,
+    "seed": 7,
+    "max_policy_steps": 220,
+    "server_url": "http://127.0.0.1:8000",
+    "server_center_crop_area": 0.35,
+    "server_health": {
+      "ok": true,
+      "service": "openvla",
+      "center_crop": true,
+      "square_crop": true,
+      "image_size": 224,
+      "crop_area": 0.35,
+      "linear_zoom": 1.6903085094570331,
+      "preprocess_owner": "server_only",
+      "returns_processed_rgb": true,
+      "supports_policy_crop": true,
+      "gripper_convention": "openvla_libero_0_close_1_open"
+    },
+    "stage_telemetry": true,
+    "capture_every_n_steps": 1,
+    "generated_at_utc": "2026-08-27T22:09:22.508810+00:00"
+  },
+  "overall": {
+    "success": 88,
+    "failure": 411,
+    "error": 1,
+    "timeout": 20,
+    "success_rate": 0.176,
+    "success_rate_ci95": [
+      0.14512588004549448,
+      0.21181487276253086
+    ],
+    "mean_applied_steps": 85.896,
+    "stage_telemetry_episodes": 500,
+    "mean_stage_level": 4.3346693386773545,
+    "stage_level_10": 32,
+    "stage_pass_counts": {
+      "S1": 487,
+      "S2": 488,
+      "S3": 474,
+      "S4": 277,
+      "S5": 230,
+      "S6": 148,
+      "S7": 91,
+      "S8": 75,
+      "S9": 64,
+      "S10": 47
+    }
+  },
+  "per_task": [
+    {
+      "task_id": 0,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 14,
+      "failure": 36,
+      "error": 0,
+      "timeout": 0,
+      "success_rate": 0.28,
+      "success_rate_ci95": [
+        0.17474014357680362,
+        0.4166538714598967
+      ],
+      "mean_applied_steps": 67.9,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 4.7,
+      "stage_level_10": 6,
+      "stage_pass_counts": {
+        "S1": 50,
+        "S2": 50,
+        "S3": 50,
+        "S4": 39,
+        "S5": 11,
+        "S6": 9,
+        "S7": 8,
+        "S8": 7,
+        "S9": 7,
+        "S10": 6
+      }
+    },
+    {
+      "task_id": 1,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 3,
+      "failure": 47,
+      "error": 0,
+      "timeout": 0,
+      "success_rate": 0.06,
+      "success_rate_ci95": [
+        0.020614596364630478,
+        0.16217343370877002
+      ],
+      "mean_applied_steps": 91.22,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 4.1,
+      "stage_level_10": 2,
+      "stage_pass_counts": {
+        "S1": 42,
+        "S2": 42,
+        "S3": 50,
+        "S4": 38,
+        "S5": 20,
+        "S6": 14,
+        "S7": 2,
+        "S8": 2,
+        "S9": 2,
+        "S10": 2
+      }
+    },
+    {
+      "task_id": 2,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 13,
+      "failure": 37,
+      "error": 0,
+      "timeout": 10,
+      "success_rate": 0.26,
+      "success_rate_ci95": [
+        0.15871379651367384,
+        0.3955342198899992
+      ],
+      "mean_applied_steps": 132.74,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 6.04,
+      "stage_level_10": 8,
+      "stage_pass_counts": {
+        "S1": 50,
+        "S2": 50,
+        "S3": 46,
+        "S4": 36,
+        "S5": 43,
+        "S6": 30,
+        "S7": 23,
+        "S8": 23,
+        "S9": 20,
+        "S10": 9
+      }
+    },
+    {
+      "task_id": 3,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 10,
+      "failure": 39,
+      "error": 1,
+      "timeout": 2,
+      "success_rate": 0.2,
+      "success_rate_ci95": [
+        0.11243629945973886,
+        0.3303737210448524
+      ],
+      "mean_applied_steps": 88.7,
+      "stage_telemetry_episodes": 49,
+      "mean_stage_level": 5.244897959183674,
+      "stage_level_10": 5,
+      "stage_pass_counts": {
+        "S1": 49,
+        "S2": 49,
+        "S3": 47,
+        "S4": 34,
+        "S5": 42,
+        "S6": 24,
+        "S7": 22,
+        "S8": 15,
+        "S9": 8,
+        "S10": 7
+      }
+    },
+    {
+      "task_id": 4,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 1,
+      "failure": 49,
+      "error": 0,
+      "timeout": 0,
+      "success_rate": 0.02,
+      "success_rate_ci95": [
+        0.0035391680889764604,
+        0.10495686471836953
+      ],
+      "mean_applied_steps": 51.26,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 3.16,
+      "stage_level_10": 0,
+      "stage_pass_counts": {
+        "S1": 50,
+        "S2": 50,
+        "S3": 48,
+        "S4": 8,
+        "S5": 2,
+        "S6": 0,
+        "S7": 0,
+        "S8": 0,
+        "S9": 0,
+        "S10": 0
+      }
+    },
+    {
+      "task_id": 5,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 2,
+      "failure": 48,
+      "error": 0,
+      "timeout": 0,
+      "success_rate": 0.04,
+      "success_rate_ci95": [
+        0.011038652660826577,
+        0.13460337877954667
+      ],
+      "mean_applied_steps": 91.76,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 3.78,
+      "stage_level_10": 0,
+      "stage_pass_counts": {
+        "S1": 49,
+        "S2": 50,
+        "S3": 50,
+        "S4": 34,
+        "S5": 6,
+        "S6": 2,
+        "S7": 1,
+        "S8": 0,
+        "S9": 0,
+        "S10": 0
+      }
+    },
+    {
+      "task_id": 6,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 34,
+      "failure": 16,
+      "error": 0,
+      "timeout": 2,
+      "success_rate": 0.68,
+      "success_rate_ci95": [
+        0.5418944286372394,
+        0.792419559060006
+      ],
+      "mean_applied_steps": 66.36,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 4.9,
+      "stage_level_10": 10,
+      "stage_pass_counts": {
+        "S1": 50,
+        "S2": 50,
+        "S3": 39,
+        "S4": 26,
+        "S5": 29,
+        "S6": 27,
+        "S7": 26,
+        "S8": 24,
+        "S9": 24,
+        "S10": 21
+      }
+    },
+    {
+      "task_id": 7,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 0,
+      "failure": 50,
+      "error": 0,
+      "timeout": 0,
+      "success_rate": 0.0,
+      "success_rate_ci95": [
+        0.0,
+        0.07135003417431873
+      ],
+      "mean_applied_steps": 81.32,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 3.86,
+      "stage_level_10": 0,
+      "stage_pass_counts": {
+        "S1": 50,
+        "S2": 50,
+        "S3": 45,
+        "S4": 18,
+        "S5": 42,
+        "S6": 33,
+        "S7": 3,
+        "S8": 0,
+        "S9": 0,
+        "S10": 0
+      }
+    },
+    {
+      "task_id": 8,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 9,
+      "failure": 41,
+      "error": 0,
+      "timeout": 6,
+      "success_rate": 0.18,
+      "success_rate_ci95": [
+        0.0977008273245379,
+        0.3079631945470261
+      ],
+      "mean_applied_steps": 114.84,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 4.58,
+      "stage_level_10": 1,
+      "stage_pass_counts": {
+        "S1": 50,
+        "S2": 50,
+        "S3": 50,
+        "S4": 34,
+        "S5": 34,
+        "S6": 8,
+        "S7": 5,
+        "S8": 3,
+        "S9": 2,
+        "S10": 1
+      }
+    },
+    {
+      "task_id": 9,
+      "episodes": 50,
+      "expected_episodes": 50,
+      "success": 2,
+      "failure": 48,
+      "error": 0,
+      "timeout": 0,
+      "success_rate": 0.04,
+      "success_rate_ci95": [
+        0.011038652660826577,
+        0.13460337877954667
+      ],
+      "mean_applied_steps": 72.86,
+      "stage_telemetry_episodes": 50,
+      "mean_stage_level": 3.0,
+      "stage_level_10": 0,
+      "stage_pass_counts": {
+        "S1": 47,
+        "S2": 47,
+        "S3": 49,
+        "S4": 10,
+        "S5": 1,
+        "S6": 1,
+        "S7": 1,
+        "S8": 1,
+        "S9": 1,
+        "S10": 1
+      }
+    }
+  ],
+  "reference": null
+}

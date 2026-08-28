@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.mp4
+*.avi
+data/**/task_*/
+logs/*.log
+!logs/prompt_ab_main.log
+!logs/samples/*.log
+backup_*/
+running/
+.DS_Store

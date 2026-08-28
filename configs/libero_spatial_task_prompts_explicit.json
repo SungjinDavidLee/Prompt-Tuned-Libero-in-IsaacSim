@@ -1,0 +1,58 @@
+{
+  "prompt_variant": "explicit_spatial_photo_style_v1",
+  "description": "Photo-style explicit English instructions mapped to the zero-based LIBERO Spatial Task IDs used by this project.",
+  "task_indexing": "zero_based",
+  "source_image_labels": "The reference image labels the same tasks T1-T10; image T1 maps to project Task 0 and image T10 maps to project Task 9.",
+  "tasks": {
+    "0": {
+      "image_label": "T1",
+      "spatial_relation": "between the plate and the ramekin",
+      "instruction": "Locate the black bowl positioned between the plate and the ramekin. Pick up that same bowl and place it fully and stably on the plate."
+    },
+    "1": {
+      "image_label": "T2",
+      "spatial_relation": "directly next to the ramekin",
+      "instruction": "Locate the black bowl directly next to the ramekin. Pick up that same bowl and place it fully and stably on the plate."
+    },
+    "2": {
+      "image_label": "T3",
+      "spatial_relation": "at the center of the table",
+      "instruction": "Locate the black bowl positioned at the center of the table. Pick up that same bowl and place it fully and stably on the plate."
+    },
+    "3": {
+      "image_label": "T4",
+      "spatial_relation": "resting on top of the cookie box",
+      "instruction": "Locate the black bowl resting on top of the cookie box. Pick up that same bowl, lift it clear of the box, and place it fully and stably on the plate."
+    },
+    "4": {
+      "image_label": "T5",
+      "spatial_relation": "inside the top drawer of the wooden cabinet",
+      "instruction": "Locate the black bowl inside the top drawer of the wooden cabinet. Pick up that same bowl, lift it clear of the drawer, and place it fully on the plate."
+    },
+    "5": {
+      "image_label": "T6",
+      "spatial_relation": "resting on top of the ramekin",
+      "instruction": "Locate the black bowl resting on top of the ramekin. Pick up that same bowl, lift it clear of the ramekin, and place it fully on the plate."
+    },
+    "6": {
+      "image_label": "T7",
+      "spatial_relation": "directly next to the cookie box",
+      "instruction": "Locate the black bowl directly next to the cookie box. Pick up that same bowl and place it fully and stably on the plate."
+    },
+    "7": {
+      "image_label": "T8",
+      "spatial_relation": "resting on the stove",
+      "instruction": "Locate the black bowl resting on the stove. Pick up that same bowl, lift it clear of the stove, and place it fully and stably on the plate."
+    },
+    "8": {
+      "image_label": "T9",
+      "spatial_relation": "directly next to the plate",
+      "instruction": "Locate the black bowl directly next to the plate. Pick up that same bowl and place it fully and stably on the plate."
+    },
+    "9": {
+      "image_label": "T10",
+      "spatial_relation": "resting on top of the wooden cabinet",
+      "instruction": "Locate the black bowl resting on top of the wooden cabinet. Pick up that same bowl, lift it clear of the cabinet, and place it fully and stably on the plate."
+    }
+  }
+}

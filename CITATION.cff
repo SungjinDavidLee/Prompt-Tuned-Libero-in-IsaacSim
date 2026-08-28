@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Does Rewriting the Instruction Help a Fine-Tuned VLA?"
+message: If you use this work, please cite it as below.
+type: software
+authors:
+  - family-names: Lee
+    given-names: Sungjin David
+repository-code: https://github.com/SungjinDavidLee/Prompt-Tuned-Libery-in-IsaacSim
+abstract: >-
+  A controlled A/B study of instruction rewriting on OpenVLA fine-tuned for
+  LIBERO-Spatial, reproduced in Isaac Sim. Rewriting all ten instructions to be
+  more explicit reduced task success from 17.6% to 5.0% across 500 episodes per
+  arm, with the degradation originating at language grounding rather than
+  control.
+keywords:
+  - vision-language-action
+  - OpenVLA
+  - LIBERO
+  - Isaac Sim
+  - prompt engineering
+license: MIT

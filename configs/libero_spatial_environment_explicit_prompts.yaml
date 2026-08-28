@@ -1,0 +1,354 @@
+simulation:
+  headless: false
+  physics_hz: 60
+  rendering_hz: 30
+
+# Keep the LIBERO pose dataset outside this bridge repository.  Set LIBERO_ROOT
+# to the local LIBERO checkout, or pass --pose-json-path to the runner.
+pose_json_path: ${LIBERO_ROOT}/libero_spatial_task_poses.json
+
+fixed_objects:
+  # The bridge directory and assets directory are siblings in the current
+  # IsaacSimplerEnv layout.  Relative paths also remain valid after cloning
+  # the repository with the same layout.
+  usd_path: ../assets/fixed_objects.usd
+  prim_path: /World/FixedObjects
+  hide_embedded_floor: true
+  hide_embedded_franka: true
+
+ground:
+  prim_path: /World/GroundPlane
+  size: 6.0
+  z: 0.0
+
+robot:
+  prim_path: /World/Franka
+  name: franka
+  # Empty means: use Isaac Sim's official Franka asset.
+  usd_path: ""
+  position: [-0.66, 0.0, 0.912]
+  orientation_quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+  # External OpenVLA/adapter commands must not be overwritten by the idle hold.
+  hold_position: false
+  base_frame: /World/Franka/panda_link0
+  ee_prim_path: /World/Franka/panda_hand
+  lula_ee_frame: right_gripper
+  # LIBERO robot0_eef_pos/quat is the right_gripper/tool frame.
+  libero_eef_frame: right_gripper
+  action_frame: world
+  # Task-0 LIBERO reset pose, calibrated once from the recorded initial
+  # right_gripper EEF pose.  Keeping this in the environment reset removes
+  # the need for a runtime NPZ EE alignment during the pure-VLA baseline.
+  # This changes only the Franka reset state; no object pose, scale, collision,
+  # gravity, or task action is authored here.
+  initial_arm_joint_positions: [0.01090, -0.20140, -0.03533, -2.48730, -0.00952, 2.28230, 0.76810]
+  initial_finger_joint_positions: [0.04, 0.04]
+  # Robot-side contact tuning only. This does not create a proxy and does not
+  # change the camera, object poses, gravity, or OpenVLA/Lula actions.
+  gripper_contact_material:
+    enabled: true
+    material_path: /World/Materials/OpenVLAFrankaFingerHighFriction
+    static_friction: 5.0
+    dynamic_friction: 5.0
+    restitution: 0.0
+    finger_link_paths:
+      - /World/Franka/panda_leftfinger
+      - /World/Franka/panda_rightfinger
+    # Reuse an already-authored thin contact proxy if the current USD has one;
+    # this patch never creates or resizes a proxy.
+    known_proxy_suffixes:
+      - OpenVLAFingerCollisionProxy
+      - Stage2FingertipCollisionProxy
+
+objects:
+  target_bowl:
+    name: target_black_bowl
+    prim_path: /World/Objects/TargetBlackBowl
+    usd_path: ../assets/black_bowl/black_bowl_obj/akita_black_bowl_isaacsim/akita_black_bowl_isaacsim.usda
+    scale: [1.0, 1.0, 1.0]
+  distractor_bowl:
+    name: distractor_black_bowl
+    prim_path: /World/Objects/DistractorBlackBowl
+    usd_path: ../assets/black_bowl/black_bowl_obj/akita_black_bowl_isaacsim/akita_black_bowl_isaacsim.usda
+    scale: [1.0, 1.0, 1.0]
+  cookies:
+    name: cookies
+    prim_path: /World/Objects/Cookies
+    usd_path: ../assets/cookies/cookies.usda
+    scale: [1.1, 1.1, 1.1]
+  plate:
+    name: plate
+    prim_path: /World/Objects/Plate
+    usd_path: ../assets/plate/plate.usdc
+    scale: [0.5, 0.5, 0.5]
+  ramekin:
+    name: ramekin
+    prim_path: /World/Objects/Ramekin
+    usd_path: ../assets/Ramekin/Ramekin.usdc
+    scale: [1.0, 1.0, 1.0]
+
+camera:
+  enabled: true
+  prim_path: /World/agentview
+  # OpenVLA success-first default: recover the original LIBERO policy
+  # observation geometry. The NPZ reference images are 224x224 after the
+  # server's square crop, but the source Isaac camera is 640x480 with this
+  # pose/FOV. The previous 256x256, 45-degree camera was not the reference
+  # view even though it was labeled "libero_agentview".
+  # D405 and the other profiles remain explicit comparison/ablation profiles.
+  profile: libero_agentview
+  position: [0.658613, 0.0, 1.610350]
+  orientation_quat_wxyz: [0.638018, 0.304850, 0.304850, 0.638018]
+  resolution: [640, 480]
+  frequency: 30
+  horizontal_fov_deg: 87.0
+  vertical_fov_deg: 58.0
+  focal_length_mm: 1.93
+  depth_min_m: 0.07
+  d405_ideal_depth_max_m: 0.50
+  render_clip_far_m: 5.0
+  display_size: [480, 360]
+  # Isaac's RTX agentview buffer is mirrored relative to native LIBERO RGB.
+  # This is an image-only correction for the policy and previews; it does
+  # not change camera pose/intrinsics or any scene/physics setting.
+  flip_horizontal: true
+  rotate_180: false
+  openvla_display_size: [360, 360]
+  openvla_window_position: [1500, 40]
+  # OpenCV window placement on a 1920-wide desktop.
+  window_position: [1000, 40]
+  depth_window_position: [1000, 430]
+  # Keep the displayed/post-processed depth inside the D405 ideal range.
+  # This does not move the camera, change RGB, alter the USD clipping plane,
+  # or change any object/rigid-body/physics setting.
+  depth_display_range_m: [0.07, 0.50]
+  # Rebase only the camera translation to the actual Isaac table asset.
+  # The nominal LIBERO/MuJoCo camera pose above is kept as the reference;
+  # Isaac Sim measures the table anchor after fixed_objects.usd is loaded and
+  # applies the small asset-to-asset translation difference.  The camera
+  # quaternion and both image-orientation flags remain unchanged, so this
+  # cannot introduce the previous upside-down-camera bug.
+  asset_relative_calibration:
+    enabled: true
+    mode: table_aabb_top_center_translation
+    anchor_prim_path: /World/FixedObjects/table/Table
+    reference_anchor_point_m: [0.0, 0.0, 0.900]
+    max_translation_correction_m: 0.250
+    preserve_orientation: true
+    log_alignment: true
+
+camera_profiles:
+  # D405-like rendered observation. This profile is retained for optical
+  # comparison and is not the native OpenVLA/LIBERO policy camera.
+  d405:
+    profile: d405
+    position: [0.658613, 0.0, 1.610350]
+    orientation_quat_wxyz: [0.638018, 0.304850, 0.304850, 0.638018]
+    resolution: [640, 480]
+    horizontal_fov_deg: 87.0
+    vertical_fov_deg: 58.0
+    focal_length_mm: 1.93
+    display_size: [480, 360]
+    flip_horizontal: true
+    rotate_180: false
+    openvla_display_size: [360, 360]
+    openvla_window_position: [1500, 40]
+
+  # Hybrid profile: LIBERO agentview extrinsics plus D405-like optical values.
+  # This is a synthetic D405 mounted at the LIBERO camera pose. Preserve the
+  # native LIBERO image convention (including the image-only horizontal
+  # correction); it is not the native 45-degree LIBERO projection and is not
+  # a physical sensor calibration by itself.
+  libero_d405_hybrid:
+    profile: libero_d405_hybrid
+    position: [0.5, 0.0, 1.35]
+    orientation_quat_wxyz: [0.65328148, 0.27059805, 0.27059805, 0.65328148]
+    resolution: [640, 480]
+    horizontal_fov_deg: 87.0
+    vertical_fov_deg: 58.0
+    focal_length_mm: 1.93
+    display_size: [480, 360]
+    window_position: [1000, 40]
+    depth_window_position: [1000, 430]
+    flip_horizontal: true
+    rotate_180: false
+    openvla_display_size: [360, 360]
+    openvla_window_position: [1500, 40]
+
+  # Native LIBERO-style policy observation recovered from the original
+  # environment YAML and checked against the recorded NPZ RGB convention.
+  # Isaac's raw RTX agentview frame is mirrored relative to native LIBERO RGB,
+  # so flip the image before display and OpenVLA inference. This is not a
+  # physical camera change.
+  libero_agentview:
+    profile: libero_agentview
+    position: [0.658613, 0.0, 1.610350]
+    orientation_quat_wxyz: [0.638018, 0.304850, 0.304850, 0.638018]
+    resolution: [640, 480]
+    horizontal_fov_deg: 87.0
+    vertical_fov_deg: 58.0
+    focal_length_mm: 1.93
+    display_size: [480, 360]
+    window_position: [1000, 40]
+    depth_window_position: [1000, 430]
+    flip_horizontal: true
+    rotate_180: false
+    openvla_display_size: [360, 360]
+    openvla_window_position: [1500, 40]
+
+  # Camera-only framing variant. It keeps the native LIBERO orientation,
+  # square 45-degree projection, and resolution, and places only the camera
+  # higher so the Franka hand remains inside the RGB frame. The strict native
+  # profile remains in libero_agentview. The horizontal flip is applied only
+  # to the image boundary and does not change object poses or physics.
+  libero_agentview_hand_visible:
+    profile: libero_agentview_hand_visible
+    position: [0.5, 0.0, 1.55]
+    orientation_quat_wxyz: [0.65328148, 0.27059805, 0.27059805, 0.65328148]
+    resolution: [256, 256]
+    horizontal_fov_deg: 45.0
+    vertical_fov_deg: 45.0
+    focal_length_mm: 1.93
+    display_size: [360, 360]
+    window_position: [1000, 40]
+    depth_window_position: [1000, 430]
+    flip_horizontal: true
+    rotate_180: false
+    openvla_display_size: [360, 360]
+    openvla_window_position: [1380, 40]
+
+  # D405 optical render plus an explicit LIBERO-like policy ROI. The raw
+  # 1280x720 RGB/depth preview remains available in Isaac Sim; only the image
+  # sent to OpenVLA is cropped by the server. No object, robot, or physics
+  # property is modified by this profile.
+  d405_libero_policy:
+    profile: d405_libero_policy
+    position: [0.5, 0.0, 1.55]
+    orientation_quat_wxyz: [0.65328148, 0.27059805, 0.27059805, 0.65328148]
+    resolution: [1280, 720]
+    frequency: 30
+    horizontal_fov_deg: 87.0
+    vertical_fov_deg: 58.0
+    focal_length_mm: 1.93
+    display_size: [480, 360]
+    window_position: [1000, 40]
+    depth_window_position: [1000, 430]
+    flip_horizontal: true
+    rotate_180: false
+    openvla_display_size: [360, 360]
+    openvla_window_position: [1500, 40]
+    policy_crop:
+      source_horizontal_fov_deg: 87.0
+      source_vertical_fov_deg: 58.0
+      target_horizontal_fov_deg: 45.0
+      target_vertical_fov_deg: 45.0
+
+libero_reference:
+  table_top_z: 0.900
+  scene_alignment_mode: auto_table
+  table_prim_path: /World/FixedObjects/table/Table
+  scene_fallback_offset_m: [0.0, 0.0, 0.0]
+  # Keep LIBERO X/Y and quaternion from pose_json.  Derive only object spawn
+  # Z from the imported asset/support AABB so elevated bowls do not overlap or
+  # fall through the cabinet/ramekin.  This does not author physics settings.
+  object_support_alignment_mode: task_support
+  support_source_z_tolerance_m: 0.025
+  table_support_objects: [plate, ramekin, cookies]
+  # Measured from the Task 0 close frame: 0.130 m was visibly too high.
+  # Keep the correction on the recorded absolute EE pose only.
+  libero_to_isaac_world_offset_m: [0.0, 0.0, 0.015]
+  cabinet_main_position: [0.0356106, -0.277635, 0.905]
+  cabinet_main_orientation_quat_wxyz: [0.218233, 0.0, 0.0, 0.975897]
+  stove_main_position: [-0.417133, -0.131107, 0.905]
+  stove_main_orientation_quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+  table_regions_xy:
+    plate: [0.060, 0.200]
+    next_to_plate: [0.010, 0.310]
+    cookie_box: [0.070, 0.030]
+    next_to_cookie_box: [0.130, -0.070]
+    between_plate_ramekin: [-0.050, 0.200]
+    ramekin: [-0.200, 0.200]
+    next_to_ramekin: [-0.180, 0.320]
+    table_center: [-0.075, 0.000]
+    stove: [-0.267133, -0.131107]
+  top_drawer_center: [0.02783836, -0.28644346, 1.09063]
+  cabinet_top_center: [0.02573322, -0.29030457, 1.12652]
+  stove_burner_surface_z: 0.950
+  distractor_bowl_xy: [0.34, -0.40]
+
+task:
+  task_id: 0
+  settle_steps: 30
+  placement_clearance_m: 0.008
+  # A plate placement is not terminal while the gripper is still over the bowl.
+  # The runner observes these values; it does not inject a scripted retreat.
+  success_require_gripper_release: true
+  success_gripper_open_joint_m: 0.025
+  success_gripper_clearance_m: 0.040
+  target_inside_drawer_center_z: 1.055
+  tasks:
+    "0":
+      # Reference image T1; project Task 0.
+      instruction: >-
+        Locate the black bowl positioned between the plate and the ramekin.
+        Pick up that same bowl and place it fully and stably on the plate.
+      target_anchor: between_plate_ramekin
+    "1":
+      # Reference image T2; project Task 1.
+      instruction: >-
+        Locate the black bowl directly next to the ramekin. Pick up that same
+        bowl and place it fully and stably on the plate.
+      target_anchor: next_to_ramekin
+    "2":
+      # Reference image T3; project Task 2.
+      instruction: >-
+        Locate the black bowl positioned at the center of the table. Pick up
+        that same bowl and place it fully and stably on the plate.
+      target_anchor: table_center
+    "3":
+      # Reference image T4; project Task 3.
+      instruction: >-
+        Locate the black bowl resting on top of the cookie box. Pick up that
+        same bowl, lift it clear of the box, and place it fully and stably on
+        the plate.
+      target_anchor: on_cookies
+    "4":
+      # Reference image T5; project Task 4.
+      instruction: >-
+        Locate the black bowl inside the top drawer of the wooden cabinet.
+        Pick up that same bowl, lift it clear of the drawer, and place it fully
+        on the plate.
+      target_anchor: top_drawer
+      open_top_drawer: true
+      top_drawer_open_distance_m: 0.16
+    "5":
+      # Reference image T6; project Task 5.
+      instruction: >-
+        Locate the black bowl resting on top of the ramekin. Pick up that same
+        bowl, lift it clear of the ramekin, and place it fully on the plate.
+      target_anchor: on_ramekin
+    "6":
+      # Reference image T7; project Task 6.
+      instruction: >-
+        Locate the black bowl directly next to the cookie box. Pick up that
+        same bowl and place it fully and stably on the plate.
+      target_anchor: next_to_cookie_box
+    "7":
+      # Reference image T8; project Task 7.
+      instruction: >-
+        Locate the black bowl resting on the stove. Pick up that same bowl, lift
+        it clear of the stove, and place it fully and stably on the plate.
+      target_anchor: on_stove
+    "8":
+      # Reference image T9; project Task 8.
+      instruction: >-
+        Locate the black bowl directly next to the plate. Pick up that same
+        bowl and place it fully and stably on the plate.
+      target_anchor: next_to_plate
+    "9":
+      # Reference image T10; project Task 9.
+      instruction: >-
+        Locate the black bowl resting on top of the wooden cabinet. Pick up that
+        same bowl, lift it clear of the cabinet, and place it fully and stably on
+        the plate.
+      target_anchor: on_cabinet

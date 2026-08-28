@@ -1,0 +1,1131 @@
+Warning: running in conda env, please deactivate before executing this script
+[Config] camera | resolution=[640, 480] | display_size=[480, 360] | window_position=[1000, 40] | depth_window_position=[1000, 430] | fov=87.00x58.00deg | flip_horizontal=True | rotate_180=False | profile=libero_agentview
+[Camera Check] libero_agentview: D405 range checks skipped; this is a policy-observation profile, not a D405 claim
+[Camera Check] libero_agentview: camera-to-table-center distance is 0.969 m
+[Config] robot | position=[-0.66, 0.0, 0.912] | initial_arm_joints=[0.0109, -0.2014, -0.03533, -2.4873, -0.00952, 2.2823, 0.7681]
+[Config] scales target_bowl=[1.0, 1.0, 1.0], distractor_bowl=[1.0, 1.0, 1.0], cookies=[1.1, 1.1, 1.1], plate=[0.5, 0.5, 0.5], ramekin=[1.0, 1.0, 1.0]
+Starting kit application with the following args:  ['/home/user/isaacsim/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/home/user/isaacsim/apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=/home/user/isaacsim/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni/kit/plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/home/user/isaacsim/exts', '--ext-folder', '/home/user/isaacsim/apps', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=32', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=32', '--portable']
+Passing the following args to the base kit application:  ['--config', '/home/user/isaacsim/IsaacSimplerEnv/openvla_isaac_bridge/libero_spatial_environment_explicit_prompts.yaml', '--task-id', '0']
+2026-08-27T22:15:30Z [Info] [carb] Logging to file: /home/user/isaacsim/kit/logs/Kit/Isaac-Sim Python/6.0/kit_20260828_071530.log
+[0.091s] [ext: omni.assets.plugins-0.0.0] startup
+[0.093s] [ext: omni.blobkey-1.1.2] startup
+[0.093s] [ext: omni.kit.async_engine-0.0.3] startup
+2026-08-28 07:15:30,946 | DEBUG | Using selector: EpollSelector
+[0.624s] [ext: omni.client.lib-1.1.1] startup
+[0.642s] [ext: omni.client-1.3.0] startup
+[0.647s] [ext: omni.protobuf.lib-1.0.0] startup
+[0.648s] [ext: omni.grpc.lib-1.0.0] startup
+[0.654s] [ext: omni.metrics.core-0.0.3] startup
+[0.654s] [ext: omni.datastore-0.0.0] startup
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1787868930.978400 4031594 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1787868930.978431 4031594 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+[0.655s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.659s] [ext: omni.hsscclient-1.1.4] startup
+[0.659s] [ext: omni.stats-1.0.1] startup
+[0.661s] [ext: omni.ujitso.default-1.0.0] startup
+[0.664s] [ext: omni.gpu_foundation-0.0.0] startup
+[1.007s] [ext: carb.windowing.plugins-1.0.1] startup
+[1.019s] [ext: omni.kit.renderer.init-1.0.1] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.65.06     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32853   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | 6cc0619b.. |
+|     |                                  |        |     |            | 61        |            |
+|=============================================================================================|
+| OS: 24.04.4 LTS (Noble Numbat) ubuntu, Version: 24.04.4, Kernel: 6.14.0-37-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: AMD Ryzen Threadripper PRO 5995WX 64-Cores
+| Cores: 64 | Logical Cores: 128
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 644402 | Free Memory: 610415
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-08-27T22:15:32Z [1,869ms] [Warning] [omni.rtx] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-08-27T22:15:32Z [1,883ms] [Warning] [omni.rtx] IOMMU is enabled.
+[2.173s] [ext: omni.kit.pipapi-0.0.0] startup
+[2.174s] [ext: omni.kit.pip_archive-0.0.0] startup
+[2.175s] [ext: isaacsim.pip.newton-0.6.1] startup
+[2.175s] [ext: omni.pip.compute-1.9.2] startup
+[2.175s] [ext: omni.isaac.core_archive-5.3.1] startup
+[2.176s] [ext: omni.kit.telemetry-0.5.2] startup
+[2.245s] [ext: omni.kit.loop-isaac-1.6.0] startup
+[2.247s] [ext: omni.kit.test-2.0.7] startup
+[2.327s] [ext: omni.materialx.libs-1.0.9] startup
+[2.337s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[2.338s] [ext: omni.usd.config-1.0.7] startup
+[2.343s] [ext: omni.usd.libs-1.0.3] startup
+[2.445s] [ext: omni.iray.libs-0.0.1] startup
+[2.451s] [ext: omni.mdl-57.0.3] startup
+[2.480s] [ext: omni.mdl.neuraylib-0.2.20] startup
+[2.483s] [ext: omni.kit.usd.mdl-1.1.9] startup
+[2.618s] [ext: omni.appwindow-1.2.2] startup
+[2.977s] [ext: omni.kit.renderer.core-1.2.2] startup
+[3.810s] [ext: omni.kit.renderer.capture-2.0.1] startup
+[3.813s] [ext: omni.kit.renderer.imgui-2.0.6] startup
+[3.889s] [ext: omni.ui-3.2.0] startup
+[3.906s] [ext: omni.kit.mainwindow-1.0.3] startup
+[3.907s] [ext: carb.audio-0.1.0] startup
+[3.917s] [ext: omni.uiaudio-1.0.0] startup
+[3.919s] [ext: omni.kit.uiapp-0.0.0] startup
+[3.919s] [ext: omni.usd.schema.metrics.assembler-110.1.0] startup
+[3.924s] [ext: omni.usd.schema.audio-0.0.1] startup
+[3.928s] [ext: omni.usd_resolver-1.0.0] startup
+[3.932s] [ext: omni.usd.core-1.8.3] startup
+[3.937s] [ext: omni.metropolis.schema-0.0.3] startup
+[3.938s] [ext: isaacsim.anim.robot.schema-0.1.1] startup
+[3.939s] [ext: omni.usd.schema.anim-0.0.1] startup
+[3.963s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[3.966s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[3.974s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[3.977s] [ext: omni.activity.core-1.0.3] startup
+[3.978s] [ext: omni.cubric-0.1.0] startup
+[3.979s] [ext: omni.graph.exec-0.9.6] startup
+[3.979s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[3.985s] [ext: usdrt.scenegraph-7.6.3] startup
+[4.021s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[4.029s] [ext: omni.inspect-1.0.2] startup
+[4.031s] [ext: omni.kit.actions.core-1.0.0] startup
+[4.033s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[4.034s] [ext: omni.kit.commands-1.5.0] startup
+[4.038s] [ext: omni.kit.exec.core-0.13.5] startup
+[4.040s] [ext: omni.kit.usd_undo-0.1.8] startup
+[4.041s] [ext: omni.kit.window.popup_dialog-2.0.25] startup
+[4.045s] [ext: omni.kit.widget.nucleus_connector-2.3.1] startup
+[4.049s] [ext: omni.timeline-1.1.0] startup
+[4.052s] [ext: omni.usd-1.16.0] startup
+[4.099s] [ext: omni.graph.core-3.1.2] startup
+[4.103s] [ext: omni.kit.notification_manager-1.0.11] startup
+[4.106s] [ext: isaacsim.core.deprecation_manager-0.4.2] startup
+[4.107s] [ext: isaacsim.replicator.agent.schema-0.1.1] startup
+[4.108s] [ext: isaacsim.robot.schema-6.3.7] startup
+[4.114s] [ext: isaacsim.robot_motion.schema-0.2.1] startup
+[4.115s] [ext: omni.anim.behavior.schema-110.1.0] startup
+[4.119s] [ext: omni.anim.graph.schema-110.1.1] startup
+[4.126s] [ext: omni.anim.navigation.schema-110.1.0] startup
+[4.129s] [ext: omni.behavior.tree.schema-110.1.0] startup
+[4.130s] [ext: omni.isaac.ml_archive-3.3.0] startup
+[4.130s] [ext: omni.kit.asset_converter-6.0.1] startup
+[4.145s] [ext: omni.pip.cloud-1.5.4] startup
+[4.148s] [ext: omni.usd.schema.flow-110.0.0] startup
+[4.149s] [ext: omni.usd.schema.mujoco-1.1.1] startup
+[4.149s] [ext: omni.usd.schema.newton-1.2.1] startup
+[4.150s] [ext: omni.usd.schema.omni_lens_distortion-1.0.0] startup
+[4.151s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[4.151s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[4.161s] [ext: omni.usd.schema.omniscripting-1.0.1] startup
+[4.166s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[4.169s] [ext: omni.usd.schema.physx-110.1.13] startup
+[4.208s] [ext: omni.usd.schema.render_settings.rtx-1.0.2] startup
+[4.212s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[4.213s] [ext: isaacsim.core.version-2.1.1] startup
+[4.214s] [ext: omni.kit.menu.core-1.2.0] startup
+[4.215s] [ext: omni.kit.menu.utils-2.2.4] startup
+[4.225s] [ext: isaacsim.app.about-2.3.1] startup
+[4.234s] [ext: isaacsim.asset.transformer-1.2.5] startup
+[4.239s] [ext: omni.scene.optimizer.core-110.1.0] startup
+[4.307s] [ext: isaacsim.asset.importer.utils-1.8.1] startup
+[4.311s] [ext: omni.convexdecomposition-110.1.13] startup
+[4.315s] [ext: omni.physics-110.1.13] startup
+[4.319s] [ext: omni.physx.gpu-110.1.13] startup
+[4.320s] [ext: omni.physx.foundation-110.1.13] startup
+[4.322s] [ext: omni.usdphysics-110.1.13] startup
+[4.324s] [ext: omni.physx.cooking-110.1.13] startup
+[4.326s] [ext: omni.physx-110.1.13] startup
+[4.339s] [ext: omni.physics.physx-110.1.13] startup
+[4.342s] [ext: isaacsim.asset.exporter.urdf-2.0.5] startup
+[4.353s] [ext: omni.kit.clipboard-1.1.1] startup
+[4.355s] [ext: omni.kit.usd.layers-2.6.1] startup
+[4.365s] [ext: omni.kit.widget.context_menu-1.4.0] startup
+[4.367s] [ext: omni.kit.context_menu-1.9.0] startup
+[4.369s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[4.371s] [ext: omni.kit.widget.nucleus_info-2.0.2] startup
+[4.371s] [ext: omni.kit.search_core-1.0.8] startup
+[4.372s] [ext: omni.kit.widget.path_field-2.0.13] startup
+[4.373s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[4.374s] [ext: omni.kit.widget.filebrowser-2.13.4] startup
+[4.381s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[4.385s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[4.386s] [ext: omni.kit.widget.search_delegate-1.0.9] startup
+[4.388s] [ext: omni.ui.scene-2.0.3] startup
+[4.397s] [ext: omni.kit.window.filepicker-2.15.5] startup
+[4.416s] [ext: omni.kit.window.file_importer-1.1.21] startup
+[4.419s] [ext: omni.kit.material.library-3.1.2] startup
+[4.427s] [ext: isaacsim.asset.transformer.rules-1.7.10] startup
+2026-08-28 07:15:34,752 | INFO | [isaacsim.asset.transformer.rules] Startup: isaacsim.asset.transformer.rules-1.7.10
+2026-08-28 07:15:34,767 | INFO | [isaacsim.asset.transformer.rules] Registered 16 rule(s)
+[4.444s] [ext: omni.usdex.libs-2.2.2] startup
+[4.457s] [ext: isaacsim.asset.importer.mjcf-3.10.1] startup
+[4.460s] [ext: isaacsim.asset.importer.urdf-3.11.2] startup
+[4.465s] [ext: omni.kit.primitive.mesh-1.1.0] startup
+[4.469s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[4.470s] [ext: omni.kit.stage_templates-2.0.2] startup
+[4.472s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[4.476s] [ext: omni.warp.core-1.13.0] startup
+[4.790s] [ext: isaacsim.core.experimental.utils-0.17.2] startup
+[4.792s] [ext: omni.physics.stageupdate-110.1.13] startup
+[4.795s] [ext: omni.physics.tensors-110.1.13] startup
+[4.801s] [ext: omni.physx.tensors-110.1.13] startup
+[4.806s] [ext: isaacsim.core.simulation_manager-1.15.6] startup
+[4.830s] [ext: isaacsim.storage.native-1.9.3] startup
+[4.832s] [ext: omni.usd.metrics.assembler.physics-110.1.13] startup
+[4.835s] [ext: isaacsim.core.utils-4.1.7] startup
+[4.839s] [ext: isaacsim.core.prims-0.11.7] startup
+[6.732s] [ext: isaacsim.core.api-5.2.13] startup
+[6.747s] [ext: isaacsim.core.cloner-1.7.3] startup
+[6.750s] [ext: isaacsim.test.docstring-1.3.2] startup
+[6.758s] [ext: isaacsim.core.experimental.prims-1.8.9] startup
+[6.794s] [ext: isaacsim.core.experimental.primdata-0.3.2] startup
+[6.797s] [ext: omni.graph.tools-1.81.0] startup
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'any' as 'Any'
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'bool' as 'Bool' and array 'BoolArray
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'bundle' as 'Bundle'
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'colord[3]' as 'Color3d' and array 'Color3dArray
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'colorf[3]' as 'Color3f' and array 'Color3fArray
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'colorh[3]' as 'Color3h' and array 'Color3hArray
+2026-08-28 07:15:37,145 | DEBUG | Defining data type 'colord[4]' as 'Color4d' and array 'Color4dArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'colorf[4]' as 'Color4f' and array 'Color4fArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'colorh[4]' as 'Color4h' and array 'Color4hArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'double' as 'Double' and array 'DoubleArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'double[2]' as 'Double2' and array 'Double2Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'double[3]' as 'Double3' and array 'Double3Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'double[4]' as 'Double4' and array 'Double4Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'execution' as 'Execution'
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'float' as 'Float' and array 'FloatArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'float[2]' as 'Float2' and array 'Float2Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'float[3]' as 'Float3' and array 'Float3Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'float[4]' as 'Float4' and array 'Float4Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'frame[4]' as 'Frame' and array 'FrameArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'half' as 'Half' and array 'HalfArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'half[2]' as 'Half2' and array 'Half2Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'half[3]' as 'Half3' and array 'Half3Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'half[4]' as 'Half4' and array 'Half4Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'int' as 'Int' and array 'IntArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'int[2]' as 'Int2' and array 'Int2Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'int[3]' as 'Int3' and array 'Int3Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'int[4]' as 'Int4' and array 'Int4Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'int64' as 'Int64' and array 'Int64Array
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'matrixd[2]' as 'Matrix2d' and array 'Matrix2dArray
+2026-08-28 07:15:37,146 | DEBUG | Defining data type 'matrixd[3]' as 'Matrix3d' and array 'Matrix3dArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'matrixd[4]' as 'Matrix4d' and array 'Matrix4dArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'normald[3]' as 'Normal3d' and array 'Normal3dArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'normalf[3]' as 'Normal3f' and array 'Normal3fArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'normalh[3]' as 'Normal3h' and array 'Normal3hArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'objectId' as 'ObjectId' and array 'ObjectIdArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'path' as 'Path'
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'pointd[3]' as 'Point3d' and array 'Point3dArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'pointf[3]' as 'Point3f' and array 'Point3fArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'pointh[3]' as 'Point3h' and array 'Point3hArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'quatd[4]' as 'Quatd' and array 'QuatdArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'quatf[4]' as 'Quatf' and array 'QuatfArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'quath[4]' as 'Quath' and array 'QuathArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'string' as 'String'
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'target' as 'Target'
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'texcoordd[2]' as 'TexCoord2d' and array 'TexCoord2dArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'texcoordf[2]' as 'TexCoord2f' and array 'TexCoord2fArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'texcoordh[2]' as 'TexCoord2h' and array 'TexCoord2hArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'texcoordd[3]' as 'TexCoord3d' and array 'TexCoord3dArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'texcoordf[3]' as 'TexCoord3f' and array 'TexCoord3fArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'texcoordh[3]' as 'TexCoord3h' and array 'TexCoord3hArray
+2026-08-28 07:15:37,147 | DEBUG | Defining data type 'timecode' as 'Timecode' and array 'TimecodeArray
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'token' as 'Token' and array 'TokenArray
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'uchar' as 'UChar' and array 'UCharArray
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'uint' as 'UInt' and array 'UIntArray
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'uint64' as 'UInt64' and array 'UInt64Array
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'vectord[3]' as 'Vector3d' and array 'Vector3dArray
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'vectorf[3]' as 'Vector3f' and array 'Vector3fArray
+2026-08-28 07:15:37,148 | DEBUG | Defining data type 'vectorh[3]' as 'Vector3h' and array 'Vector3hArray
+[6.832s] [ext: omni.graph-1.142.5] startup
+[6.894s] [ext: isaacsim.core.experimental.actuators-0.1.2] startup
+[6.921s] [ext: isaacsim.core.experimental.materials-0.7.1] startup
+[6.926s] [ext: isaacsim.core.experimental.objects-0.8.1] startup
+2026-08-28 07:15:37,321 | DEBUG | matplotlib data path: /home/user/isaacsim/exts/omni.isaac.core_archive/pip_prebundle/matplotlib/mpl-data
+2026-08-28 07:15:37,329 | DEBUG | CONFIGDIR=/home/user/.config/matplotlib
+2026-08-28 07:15:37,333 | DEBUG | interactive is False
+2026-08-28 07:15:37,333 | DEBUG | platform is linux
+[7.036s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[7.039s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[7.041s] [ext: omni.index.libs-387500.4413.0] startup
+[7.041s] [ext: omni.index-1.0.1] startup
+[7.041s] [ext: omni.ujitso.client-0.0.0] startup
+[7.042s] [ext: omni.usd.schema.playback-1.0.0] startup
+[7.046s] [ext: omni.volume-0.5.2] startup
+[7.052s] [ext: omni.hydra.rtx-1.0.4] startup
+2026-08-27T22:15:37Z [7,028ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[7.105s] [ext: omni.kit.hydra_texture-1.6.0] startup
+[7.111s] [ext: omni.kit.raycast.query-1.2.0] startup
+[7.118s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[7.121s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[7.123s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[7.128s] [ext: omni.kit.widget.viewport-109.2.0] startup
+[7.134s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[7.135s] [ext: omni.kit.viewport.window-109.0.2] startup
+[7.160s] [ext: omni.kit.viewport.utility-2.0.1] startup
+[7.162s] [ext: isaacsim.core.rendering_manager-0.4.3] startup
+[7.191s] [ext: omni.graph.action_core-1.1.9] startup
+[7.195s] [ext: omni.graph.action_nodes_core-2.11.0] startup
+[7.199s] [ext: omni.graph.action_nodes-2.11.0] startup
+[7.239s] [ext: omni.graph.action-2.10.2] startup
+[7.241s] [ext: omni.graph.image.core-0.6.1] startup
+[7.243s] [ext: omni.graph.image.nodes-1.3.1] startup
+[7.245s] [ext: omni.graph.nodes_core-2.11.0] startup
+[7.252s] [ext: omni.graph.nodes-2.12.0] startup
+[7.261s] [ext: omni.kit.hotkeys.core-1.3.12] startup
+[7.263s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[7.267s] [ext: omni.kit.property.adapter.usd-1.0.5] startup
+[7.268s] [ext: omni.kit.widget.filter-1.1.5] startup
+[7.270s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[7.271s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[7.274s] [ext: omni.kit.window.file_exporter-1.0.36] startup
+[7.275s] [ext: omni.kit.widget.stage-4.4.0] startup
+[7.290s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[7.292s] [ext: omni.kit.window.file-2.0.10] startup
+[7.298s] [ext: omni.kit.window.content_browser-3.1.8] startup
+[7.315s] [ext: omni.kit.window.property-1.15.1] startup
+[7.332s] [ext: omni.kit.property.usd-4.9.4] startup
+[7.347s] [ext: omni.graph.scriptnode-2.10.2] startup
+[7.364s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[7.366s] [ext: omni.kit.widget.settings-2.0.0] startup
+[7.370s] [ext: omni.kit.window.preferences-1.8.3] startup
+[7.378s] [ext: omni.kit.viewport.menubar.core-107.2.2] startup
+[7.398s] [ext: omni.syntheticdata-0.6.15] startup
+[7.449s] [ext: omni.replicator.nv-1.1.1] startup
+[7.458s] [ext: omni.videoencoding-0.2.1] startup
+[7.461s] [ext: omni.replicator.core-1.13.27] startup
+2026-08-27T22:15:37Z [7,429ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+Warp 1.13.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/user/.cache/warp/1.13.0
+2026-08-27T22:15:37Z [7,556ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[7.848s] [ext: isaacsim.core.nodes-5.10.5] startup
+[7.907s] [ext: isaacsim.core.throttling-2.3.5] startup
+[7.909s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[7.911s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[7.937s] [ext: omni.kit.window.extensions-1.5.10] startup
+[7.946s] [ext: isaacsim.gui.components-1.8.5] startup
+[7.954s] [ext: isaacsim.robot.surface_gripper-3.6.2] startup
+[7.975s] [ext: isaacsim.robot.manipulators-3.4.4] startup
+[7.993s] [ext: isaacsim.robot_motion.lula-4.1.3] startup
+[8.004s] [ext: isaacsim.robot_motion.motion_generation-8.2.9] startup
+[8.016s] [ext: isaacsim.cortex.framework-1.0.18] startup
+[8.019s] [ext: isaacsim.cortex.behaviors-2.0.17] startup
+[8.022s] [ext: isaacsim.examples.base-1.3.2] startup
+[8.024s] [ext: omni.kit.widget.zoombar-1.0.7] startup
+[8.026s] [ext: omni.kit.browser.core-2.3.18] startup
+[8.033s] [ext: omni.kit.browser.folder.core-2.0.2] startup
+[8.042s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[8.043s] [ext: omni.kit.window.stage-2.6.1] startup
+[8.050s] [ext: omni.kit.menu.stage-1.2.7] startup
+[8.052s] [ext: omni.kit.usd.collect-3.0.6] startup
+[8.057s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[8.059s] [ext: omni.kit.tool.collect-2.2.19] startup
+[8.062s] [ext: isaacsim.examples.browser-0.3.2] startup
+[8.066s] [ext: omni.kit.search.files-1.0.4] startup
+[8.067s] [ext: omni.kit.widget.calendar-1.0.9] startup
+[8.069s] [ext: omni.kit.widget.extended_searchfield-1.0.31] startup
+[8.081s] [ext: omni.simready.content.browser-0.3.7] startup
+[8.242s] [ext: isaacsim.gui.content_browser-0.4.3] startup
+[8.246s] [ext: omni.kit.selection-0.1.6] startup
+[8.248s] [ext: isaacsim.gui.menu-2.10.5] startup
+[8.261s] [ext: isaacsim.gui.property-1.6.4] startup
+[8.271s] [ext: omni.kit.viewport.actions-110.0.0] startup
+[8.278s] [ext: omni.kit.viewport.menubar.display-107.1.3] startup
+[8.280s] [ext: isaacsim.gui.sensors.icon-2.2.1] startup
+[8.284s] [ext: omni.behavior.scripting.core-110.1.0] startup
+[8.288s] [ext: isaacsim.replicator.behavior-1.5.4] startup
+[8.290s] [ext: isaacsim.replicator.experimental.domain_randomization-1.2.5] startup
+[8.319s] [ext: isaacsim.replicator.domain_randomization-1.2.2] startup
+[8.436s] [ext: isaacsim.replicator.writers-1.5.4] startup
+[8.480s] [ext: isaacsim.robot.experimental.wheeled_robots-0.2.11] startup
+[8.517s] [ext: isaacsim.robot.policy.examples-5.2.12] startup
+[8.535s] [ext: isaacsim.robot.wheeled_robots-5.2.4] startup
+[8.541s] [ext: isaacsim.robot.wheeled_robots.nodes-0.1.5] startup
+[8.597s] [ext: isaacsim.robot_motion.experimental.motion_generation-6.1.3] startup
+[8.615s] [ext: isaacsim.robot_motion.cumotion-1.3.1] startup
+[8.638s] [ext: omni.kit.numpy.common-0.1.3] startup
+[8.640s] [ext: isaacsim.sensors.camera-1.7.9] startup
+[8.692s] [ext: isaacsim.sensors.experimental.physics-3.0.2] startup
+[8.704s] [ext: omni.sensors.net-1.0.1] startup
+[8.709s] [ext: omni.sensors.nv.common-3.0.0] startup
+[8.727s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[8.732s] [ext: omni.sensors.nv.acoustic-3.0.0] startup
+[8.737s] [ext: omni.sensors.nv.ids-2.0.1] startup
+[8.740s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[8.747s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[8.752s] [ext: isaacsim.sensors.experimental.rtx-1.4.6] startup
+2026-08-28 07:15:39,088 | DEBUG | CACHEDIR=/home/user/.cache/matplotlib
+2026-08-28 07:15:39,093 | DEBUG | Using fontManager instance from /home/user/.cache/matplotlib/fontlist-v390.json
+[9.131s] [ext: isaacsim.sensors.physics.nodes-1.5.3] startup
+[9.141s] [ext: isaacsim.util.debug_draw-3.2.3] startup
+[9.150s] [ext: isaacsim.sensors.physx-2.5.5] startup
+[9.163s] [ext: isaacsim.sensors.rtx-15.17.1] startup
+[9.180s] [ext: isaacsim.simulation_app-2.18.4] startup
+[9.181s] [ext: omni.anim.curve.core-1.6.0] startup
+[9.198s] [ext: omni.graph.ui_nodes-2.11.1] startup
+[9.245s] [ext: omni.hydra.scene_api-0.1.3] startup
+[9.252s] [ext: omni.kit.manipulator.camera-110.0.0] startup
+[9.258s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[9.260s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[9.267s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[9.278s] [ext: omni.kit.manipulator.tool.snap-1.5.14] startup
+[9.284s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[9.287s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[9.296s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[9.299s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[9.299s] [ext: omni.kit.manipulator.selection-109.0.1] startup
+[9.301s] [ext: omni.kit.menu.create-2.0.2] startup
+[9.304s] [ext: omni.kit.property.audio-1.0.16] startup
+[9.309s] [ext: omni.kit.property.camera-1.0.14] startup
+[9.311s] [ext: omni.kit.property.geometry-2.1.2] startup
+[9.317s] [ext: omni.kit.property.light-1.0.14] startup
+2026-08-27T22:15:39Z [9,311ms] [Warning] [omni.usd] Encountered USD Warnings but USD Diagnostics are currently muted. To view USD Warnings, please set the '/persistent/app/usd/muteUsdDiagnostics' setting to false in Preferences page.
+[9.370s] [ext: omni.kit.property.material-1.14.6] startup
+[9.381s] [ext: omni.kit.property.render-1.2.2] startup
+[9.383s] [ext: omni.kit.property.transform-1.6.9] startup
+[9.388s] [ext: omni.kit.property.bundle-1.5.1] startup
+[9.391s] [ext: omni.kit.usdz_export-1.1.0] startup
+[9.395s] [ext: omni.kit.tool.asset_importer-6.0.1] startup
+[9.402s] [ext: omni.kit.ui.actions-1.0.5] startup
+[9.405s] [ext: omni.kit.viewport.menubar.camera-107.0.10] startup
+[9.412s] [ext: omni.kit.viewport.menubar.lighting-107.3.2] startup
+[9.416s] [ext: omni.kit.viewport.menubar.render-110.0.0] startup
+[9.419s] [ext: omni.kit.viewport.menubar.settings-110.0.1] startup
+[9.425s] [ext: omni.kit.window.console-1.1.9] startup
+[9.432s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[9.436s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[9.439s] [ext: omni.ocio-0.1.1] startup
+[9.441s] [ext: omni.physx.commands-110.1.13] startup
+[9.446s] [ext: omni.replicator.replicator_yaml-2.0.12] startup
+[9.466s] [ext: omni.rtx.window.settings-0.8.0] startup
+[9.475s] [ext: omni.rtx.settings.core-0.7.1] startup
+[9.480s] [ext: omni.usd.metrics.assembler.ui-110.1.1] startup
+[9.492s] [ext: semantics.schema.editor-2.0.2] startup
+[9.497s] [ext: semantics.schema.property-2.0.2] startup
+[9.499s] [ext: omni.kit.menu.common-2.0.2] startup
+[9.501s] [ext: isaacsim.exp.base-6.0.1] startup
+[9.501s] [ext: isaacsim.exp.base.python-6.0.1] startup
+[9.503s] Simulation App Starting
+[11.538s] Simulation App Startup Complete
+[11.551s] app ready
+2026-08-28 07:15:42,377 | INFO | [Pose JSON] command-line path selected: /home/user/LIBERO/libero_spatial_task_poses.json
+2026-08-28 07:15:42,378 | INFO | [OpenVLA Observation] success-first native LIBERO agentview is active; policy crop is disabled
+2026-08-28 07:15:42,378 | INFO | [Robot] hold_position=False
+[Pose JSON] loaded: /home/user/LIBERO/libero_spatial_task_poses.json
+[Pose JSON] task=0; init_state_id=0
+[Ground] Isaac Sim default GroundPlane: /World/GroundPlane
+[Fixed USD] removed embedded duplicate: /World/FixedObjects/GroundPlane
+[Pose Applied] wooden_cabinet_1_main -> /World/FixedObjects/wooden_cabinet
+  position=[0.025233484, -0.27537853, 0.905]
+  orientation_wxyz=[0.227079398, 0.0, 0.0, 0.973876248]
+[Fixed objects] referenced: /home/user/isaacsim/IsaacSimplerEnv/assets/fixed_objects.usd -> /World/FixedObjects
+[Lighting] DomeLight + key/fill SphereLights created
+[Franka] https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Robots/FrankaRobotics/FrankaPanda/franka.usd -> /World/Franka; articulation=/World/Franka
+[Gripper Contact Material] defined | path=/World/Materials/OpenVLAFrankaFingerHighFriction | static_friction=5.000 | dynamic_friction=5.000 | restitution=0.000
+[Gripper Contact Material] applied | bindable_collision_prims=0 | instanced_collision_prims=2 | material_bindings=2 | material=/World/Materials/OpenVLAFrankaFingerHighFriction
+[Gripper Contact Material] NOTE: finger colliders exist but are instance proxies, so the configured friction (5.00/5.00) is NOT in effect; contacts use the asset's own material. Fixing this requires de-instancing the finger links or authoring the material on the referenced prototype, which changes contact dynamics and should be evaluated as its own ablation. | paths=['/World/Franka/panda_leftfinger/geometry/panda_leftfinger', '/World/Franka/panda_rightfinger/geometry/panda_rightfinger']
+[Gripper Contact Material] WARNING: no child collision prims were exposed under these finger links; inherited fallback bindings=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+[Object] target_bowl: /home/user/isaacsim/IsaacSimplerEnv/assets/black_bowl/black_bowl_obj/akita_black_bowl_isaacsim/akita_black_bowl_isaacsim.usda -> /World/Objects/TargetBlackBowl; rigid=/World/Objects/TargetBlackBowl/Geometry/Body/object
+[Object] distractor_bowl: /home/user/isaacsim/IsaacSimplerEnv/assets/black_bowl/black_bowl_obj/akita_black_bowl_isaacsim/akita_black_bowl_isaacsim.usda -> /World/Objects/DistractorBlackBowl; rigid=/World/Objects/DistractorBlackBowl/Geometry/Body/object
+[Object] cookies: /home/user/isaacsim/IsaacSimplerEnv/assets/cookies/cookies.usda -> /World/Objects/Cookies; rigid=/World/Objects/Cookies/Geometry/Body
+[Object] plate: /home/user/isaacsim/IsaacSimplerEnv/assets/plate/plate.usdc -> /World/Objects/Plate; rigid=/World/Objects/Plate/plate
+[Object] ramekin: /home/user/isaacsim/IsaacSimplerEnv/assets/Ramekin/Ramekin.usdc -> /World/Objects/Ramekin; rigid=/World/Objects/Ramekin/Ramekin
+[Camera] agentview
+  profile=libero_agentview
+  path=/World/agentview
+  nominal_position=[0.658613, 0.0, 1.61035]
+  effective_position=[0.658613, 0.0, 1.61035]
+  orientation_wxyz=[0.638018, 0.30485, 0.30485, 0.638018]
+  asset_anchor_delta=[0.0, 0.0, 0.0]
+  orientation_transform=none
+  flip_horizontal=True
+  rotate_180=False
+  resolution=640x480
+  fov=87.0x58.0
+[Camera Calibration] | status=already_aligned | mode=table_aabb_top_center_translation | anchor=/World/FixedObjects/table/Table | delta_m=[0.0, 0.0, 0.0] | clipped=False | orientation_preserved=True
+2026-08-27T22:15:44Z [14,271ms] [Warning] [omni.rtx] DLSS increasing input dimensions: Render resolution of (320, 240) is below minimal input resolution of 300.
+2026-08-27T22:15:44Z [14,553ms] [Warning] [omni.physx.plugin] The rigid body at /World/FixedObjects/fire_stove/Geometry/Body has a possibly invalid inertia tensor of {1.0, 1.0, 1.0} and a negative mass, small sphere approximated inertia was used. Either specify correct values in the mass properties, or add collider(s) to any shape(s) that you wish to automatically compute mass properties for.
+2026-08-27T22:15:44Z [14,553ms] [Warning] [omni.physx.plugin] The rigid body at /World/FixedObjects/fire_stove/Geometry/Body/object has a possibly invalid inertia tensor of {1.0, 1.0, 1.0} and a negative mass, small sphere approximated inertia was used. Either specify correct values in the mass properties, or add collider(s) to any shape(s) that you wish to automatically compute mass properties for.
+2026-08-27T22:15:44Z [14,553ms] [Warning] [omni.physx.plugin] The rigid body at /World/FixedObjects/fire_stove/Geometry/Body/object/base has a possibly invalid inertia tensor of {1.0, 1.0, 1.0} and a negative mass, small sphere approximated inertia was used. Either specify correct values in the mass properties, or add collider(s) to any shape(s) that you wish to automatically compute mass properties for.
+2026-08-27T22:15:44Z [14,553ms] [Warning] [omni.physx.plugin] The rigid body at /World/FixedObjects/wooden_cabinet/Geometry/Body has a possibly invalid inertia tensor of {1.0, 1.0, 1.0} and a negative mass, small sphere approximated inertia was used. Either specify correct values in the mass properties, or add collider(s) to any shape(s) that you wish to automatically compute mass properties for.
+2026-08-27T22:15:44Z [14,553ms] [Warning] [omni.physx.plugin] The rigid body at /World/FixedObjects/wooden_cabinet/Geometry/Body/object has a possibly invalid inertia tensor of {1.0, 1.0, 1.0} and a negative mass, small sphere approximated inertia was used. Either specify correct values in the mass properties, or add collider(s) to any shape(s) that you wish to automatically compute mass properties for.
+2026-08-27T22:15:44Z [14,584ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+[Runtime] initialized target_bowl
+[Runtime] initialized distractor_bowl
+[Runtime] initialized cookies
+[Runtime] initialized plate
+[Runtime] initialized ramekin
+2026-08-27T22:15:45Z [15,089ms] [Warning] [omni.syntheticdata.plugin] SdRenderVarPtr missing valid input renderVar LdrColorSDbuff
+2026-08-28 07:15:45,536 | INFO | Discovered 12 Kit-shipped MDL basename(s) and 12 suffix form(s) (merged with 15 hardcoded fallback basename(s)).
+[Frame Contract] | base=/World/Franka/panda_link0 | ee_prim=/World/Franka/panda_hand | lula_ee_frame=right_gripper | action_frame=world
+[Frame Pose] base | path=/World/Franka/panda_link0 | position=[-0.66, 0.0, 0.912] | orientation_wxyz=[1.0, 0.0, 0.0, 0.0]
+[Frame Pose] ee | path=/World/Franka/panda_hand | position=[-0.211002, -0.011153, 1.273685] | orientation_wxyz=[2.1e-05, 0.999997, -0.000163, -0.002492]
+[AABB] target_bowl
+  min=[-0.10589  0.14436  1.11007]
+  max=[0.00588 0.25562 1.16272]
+  bottom_offset=0.00000
+[AABB] distractor_bowl
+  min=[ 0.28411 -0.45564  1.11007]
+  max=[ 0.39588 -0.34438  1.16272]
+  bottom_offset=0.00000
+[AABB] cookies
+  min=[ 0.03586 -0.01599  1.09903]
+  max=[0.10414 0.07599 1.12112]
+  bottom_offset=0.01104
+[AABB] plate
+  min=[-0.00862  0.13151  1.11006]
+  max=[0.12862 0.2685  1.12671]
+  bottom_offset=0.00002
+[AABB] ramekin
+  min=[-0.24438  0.15564  1.11008]
+  max=[-0.1557   0.24429  1.15341]
+  bottom_offset=-0.00000
+[Pose Applied] wooden_cabinet_1_main -> /World/FixedObjects/wooden_cabinet
+  position=[0.025233484, -0.27537853, 0.905]
+  orientation_wxyz=[0.227079398, 0.0, 0.0, 0.973876248]
+[Pose Alignment] | object=plate | support=table | source_z=0.970000 | support_top_z=0.900000 | aligned_z=0.908018 | bottom_offset=0.000018
+[Pose Applied] plate_1_main -> plate
+  position=[0.053409, 0.205182, 0.908018]
+  source_position=[0.053409167, 0.205182337, 0.97]
+  support=table
+  orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Pose Alignment] | object=ramekin | support=table | source_z=0.970000 | support_top_z=0.900000 | aligned_z=0.907997 | bottom_offset=-0.000003
+[Pose Applied] glazed_rim_porcelain_ramekin_1_main -> ramekin
+  position=[-0.197384, 0.189135, 0.907997]
+  source_position=[-0.19738417, 0.189135261, 0.97]
+  support=table
+  orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Pose Alignment] | object=cookies | support=table | source_z=0.970000 | support_top_z=0.900000 | aligned_z=0.919042 | bottom_offset=0.011042
+[Pose Applied] cookies_1_main -> cookies
+  position=[0.05786, 0.026433, 0.919042]
+  source_position=[0.057859588, 0.026432941, 0.97]
+  support=table
+  orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Pose Alignment] | object=target_bowl | support=table | source_z=0.970000 | support_top_z=0.900000 | aligned_z=0.908004 | bottom_offset=0.000004
+[Pose Applied] akita_black_bowl_1_main -> target_bowl
+  position=[-0.063483, 0.202063, 0.908004]
+  source_position=[-0.063482818, 0.202062562, 0.97]
+  support=table
+  orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Pose Alignment] | object=distractor_bowl | support=table | source_z=0.970000 | support_top_z=0.900000 | aligned_z=0.908004 | bottom_offset=0.000004
+[Pose Applied] akita_black_bowl_2_main -> distractor_bowl
+  position=[-0.18873, 0.320385, 0.908004]
+  source_position=[-0.188730494, 0.320384503, 0.97]
+  support=table
+  orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Task 0] Locate the black bowl positioned between the plate and the ramekin. Pick up that same bowl and place it fully and stably on the plate.
+  placement_mode=libero_xy_quat_plus_task_support_z
+[Reset Default] plate | position=[0.053409, 0.205182, 0.908018] | orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Reset Default] ramekin | position=[-0.197384, 0.189135, 0.907997] | orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Reset Default] cookies | position=[0.05786, 0.026433, 0.919042] | orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Reset Default] target_bowl | position=[-0.063483, 0.202063, 0.908004] | orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Reset Default] distractor_bowl | position=[-0.18873, 0.320385, 0.908004] | orientation_wxyz=[0.707107, 0.0, 0.0, 0.707107]
+[Reset Settled Pose] target_bowl | position=[-0.0635019987821579, 0.20205700397491455, 0.8979169726371765] | orientation_wxyz=[0.7071059942245483, -0.00021600000036414713, -0.00039500001003034413, 0.7071070075035095]
+[Reset Settled Pose] distractor_bowl | position=[-0.18874900043010712, 0.32037898898124695, 0.8978400230407715] | orientation_wxyz=[0.7071009874343872, -0.00021499999274965376, -0.0003969999961555004, 0.7071120142936707]
+[Reset Settled Pose] cookies | position=[0.05753299966454506, 0.02632799930870533, 0.9102939963340759] | orientation_wxyz=[0.7070689797401428, 0.0028029999230057, 0.0026489999145269394, 0.7071340084075928]
+[Reset Settled Pose] plate | position=[0.05337800085544586, 0.2051669955253601, 0.8988850116729736] | orientation_wxyz=[0.7071080207824707, -0.007327999919652939, 0.003510999958962202, 0.7070590257644653]
+[Reset Settled Pose] ramekin | position=[-0.19636599719524384, 0.18870200216770172, 0.8984360098838806] | orientation_wxyz=[0.7055060267448425, 0.007528999820351601, 0.017849000170826912, 0.7084389925003052]
+[Camera Geometry] table_aabb | min=[-0.499987, -0.599992, 3e-06] | max=[0.500013, 0.600008, 0.900003] | top_center=[1.3e-05, 8e-06, 0.900003] | camera_to_table_top=0.9687 m
+[Camera Geometry] target_bowl | rigid_origin=[-0.063502, 0.202057, 0.897917] | aabb_center=[-0.063513, 0.202045, 0.924238] | aabb_min=[-0.119166, 0.146149, 0.897851] | aabb_max=[-0.00786, 0.257941, 0.950625] | camera_to_bowl_center=1.0164 m
+[Camera Contract] effective_pose | position=[0.658613, 0.0, 1.61035] | orientation_wxyz=[0.638018, 0.30485, 0.30485, 0.638018] | flip_horizontal=True | rotate_180=False | camera_orientation_changed=False | image_rotation_injected=False
+2026-08-28 07:15:46,260 | INFO | [Camera Contract] profile=libero_agentview position=[0.658613, 0.0, 1.61035] orientation_wxyz=[0.638018, 0.30485, 0.30485, 0.638018] resolution=[640, 480] fov=87.0x58.0 flip_horizontal=True rotate_180=False frame_index=0 calibration=already_aligned
+2026-08-28 07:15:46,261 | INFO | [World Calibration] LIBERO->Isaac translation=[0.0, 0.0, 0.015] m source=yaml (absolute libero_eef_pose replay only)
+2026-08-28 07:15:46,261 | INFO | [Replay Target Alignment] measured target-bowl settle pose is diagnostic-only; recorded LIBERO EEF targets are unchanged
+2026-08-28 07:15:46,261 | INFO | EE prim: /World/Franka/panda_hand
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-08-28 07:15:46,263 | INFO | Lula IK ready: ee_frame=right_gripper
+2026-08-28 07:15:46,263 | INFO | EE control pose source: ArticulationKinematicsSolver frame=right_gripper
+2026-08-28 07:15:46,264 | INFO | Lula base pose: position=[-0.66, 0.0, 0.912]
+2026-08-28 07:15:46,264 | INFO | [Joints] articulation DOFs=9; IK mapping source=ArticulationKinematicsSolver; finger indices=[7, 8]
+2026-08-28 07:15:46,264 | INFO | [IK Seed] keeping current Isaac joint configuration
+2026-08-28 07:15:46,265 | INFO | [EE Frame Diagnostic] visible_pose=panda_hand; lula_pose=right_gripper; right_from_hand_translation=[-7e-06, 7e-06, 0.100016]
+2026-08-28 07:15:46,265 | INFO | [EE Frame Diagnostic] right_from_hand_rotation=[[-1.0, 5e-06, -3.4e-05], [-5e-06, -1.0, 5e-05], [-3.4e-05, 5e-05, 1.0]]; LIBERO EEF targets will be transformed to lula_pose
+2026-08-28 07:15:46,265 | INFO | [Frame Contract] libero_eef=right_gripper -> right_gripper; no hand-to-tool translation is applied
+2026-08-28 07:15:46,863 | INFO | [Startup Gripper] requested=OPEN width=0.0400 measured_fingers=[0.04, 0.04]
+2026-08-28 07:15:46,863 | INFO | [Capture] directory=/home/user/LIBERO/experiments/v13_explicit_50ep/task_00/running/episode_004 every_n_steps=1; raw RGB and exact server-returned OpenVLA RGB will be saved
+2026-08-28 07:15:46,863 | INFO | [Action] LIBERO scale: translation=0.0500 m, rotation=0.5000 rad
+2026-08-28 07:15:46,864 | INFO | [Simulation] physics steps per action=10
+2026-08-28 07:15:46,864 | INFO | [Safety] max episode EE translation=disabled; workspace bounds=None; IK policy=hold; recovery_limit=5; online_close_policy=continue; online_close_retries=3
+2026-08-28 07:15:46,867 | INFO | OpenVLA health: {'ok': True, 'service': 'openvla', 'center_crop': True, 'square_crop': True, 'image_size': 224, 'crop_area': 0.35, 'linear_zoom': 1.6903085094570331, 'preprocess_owner': 'server_only', 'returns_processed_rgb': True, 'supports_policy_crop': True, 'gripper_convention': 'openvla_libero_0_close_1_open'}
+2026-08-28 07:15:46,867 | INFO | [READY] task=0 instruction=Locate the black bowl positioned between the plate and the ramekin. Pick up that same bowl and place it fully and stably on the plate.
+2026-08-28 07:15:46,868 | INFO | action frame: libero_world -> isaac_world; rotation-frame=world; frame rotation is explicit and calibrated
+2026-08-28 07:15:46,868 | INFO | [Action Frame] source=libero_world target=isaac_world rotation=[[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+2026-08-28 07:15:46,868 | INFO | [Execution Mode] online
+2026-08-28 07:15:46,871 | INFO | [Stage Telemetry] enabled; physics_hz=60.000 approach_radius=0.0800 m lift_height=0.0400 m stable_release=2.000 s S0=pass
+2026-08-28 07:15:46,871 | INFO | [Stage S10] passive confirmation interval=60 physics steps; samples=3; observed stability target=2.000 s
+2026-08-28 07:15:46,933 | INFO | [Camera Frame] policy_step=0 frame_index=1 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:15:47,249 | INFO | [OpenVLA Timing] encode_ms=10.7 http_infer_ms=302.7 total_ms=316.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:47,251 | INFO | [Diagnostics] first raw action=[0.62401, 0.43876, -0.00268, 0.00833, -0.03155, -0.04129, 0.99608]; camera RGB was sent to server; OpenVLA RGB preview is the server-preprocessed image
+2026-08-28 07:15:47,251 | WARNING | [Diagnostics] first dz is near zero (-0.00268); if this persists, the issue is model input/domain calibration rather than IK
+2026-08-27T22:15:47Z [16,882ms] [Warning] [OpenVLAIsaacRunner] [Diagnostics] first dz is near zero (-0.00268); if this persists, the issue is model input/domain calibration rather than IK
+2026-08-28 07:15:47,252 | INFO | [step 0000 candidate] raw=[0.62401, 0.43876, -0.00268, 0.00833, -0.03155, -0.04129, 0.99608] delta_m=[0.0312, 0.02194, -0.00013] rot_rad=[0.00416, -0.01577, -0.02064] grip=+1
+2026-08-28 07:15:47,254 | DEBUG | [IK] positions=[0.01314, -0.11553, 0.00796, -2.40149, 0.00669, 2.29511, 0.82273] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:47,254 | INFO | [IK] ArticulationAction mapping: positions=7 joint_indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:47,254 | INFO | [step 0000] raw=[0.62401, 0.43876, -0.00268, 0.00833, -0.03155, -0.04129, 0.99608] delta_m=[0.0312, 0.02194, -0.00013] rot_rad=[0.00416, -0.01577, -0.02064] grip=+1 target=[-0.18069, 0.01067, 1.1727]
+2026-08-28 07:15:47,512 | INFO | [Stage] policy_step=0000 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:47,843 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=288.2 total_ms=301.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:47,844 | INFO | [step 0001 candidate] raw=[0.9342, 0.3845, 0.17329, -0.04299, 4e-05, 0.02601, 0.99608] delta_m=[0.04671, 0.01922, 0.00866] rot_rad=[-0.0215, 2e-05, 0.013] grip=+1
+2026-08-28 07:15:47,845 | DEBUG | [IK] positions=[0.01823, -0.00504, 0.03812, -2.24735, -0.02161, 2.24408, 0.85686] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:47,846 | INFO | [step 0001] raw=[0.9342, 0.3845, 0.17329, -0.04299, 4e-05, 0.02601, 0.99608] delta_m=[0.04671, 0.01922, 0.00866] rot_rad=[-0.0215, 2e-05, 0.013] grip=+1 target=[-0.13945, 0.02703, 1.18026]
+2026-08-28 07:15:48,058 | INFO | [Stage] policy_step=0001 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:48,381 | INFO | [OpenVLA Timing] encode_ms=10.9 http_infer_ms=278.0 total_ms=291.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:48,382 | INFO | [step 0002 candidate] raw=[0.6702, 0.64376, -0.00268, -0.02147, -0.03756, 0.00013, 0.99608] delta_m=[0.03351, 0.03219, -0.00013] rot_rad=[-0.01074, -0.01878, 6e-05] grip=+1
+2026-08-28 07:15:48,383 | DEBUG | [IK] positions=[0.03605, 0.07073, 0.08229, -2.16329, -0.04345, 2.24952, 0.92579] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:48,383 | INFO | [step 0002] raw=[0.6702, 0.64376, -0.00268, -0.02147, -0.03756, 0.00013, 0.99608] delta_m=[0.03351, 0.03219, -0.00013] rot_rad=[-0.01074, -0.01878, 6e-05] grip=+1 target=[-0.11404, 0.06056, 1.17755]
+2026-08-28 07:15:48,605 | INFO | [Stage] policy_step=0002 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:48,937 | INFO | [OpenVLA Timing] encode_ms=12.4 http_infer_ms=290.2 total_ms=305.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:48,938 | INFO | [step 0003 candidate] raw=[0.855, 0.57141, -0.00268, -0.03886, -0.05561, 0.00013, 0.99608] delta_m=[0.04275, 0.02857, -0.00013] rot_rad=[-0.01943, -0.02781, 6e-05] grip=+1
+2026-08-28 07:15:48,940 | DEBUG | [IK] positions=[0.04365, 0.17539, 0.10521, -2.03328, -0.08784, 2.23957, 0.99067] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:48,940 | INFO | [step 0003] raw=[0.855, 0.57141, -0.00268, -0.03886, -0.05561, 0.00013, 0.99608] delta_m=[0.04275, 0.02857, -0.00013] rot_rad=[-0.01943, -0.02781, 6e-05] grip=+1 target=[-0.07651, 0.07827, 1.17591]
+2026-08-28 07:15:49,153 | INFO | [Stage] policy_step=0003 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:49,491 | INFO | [OpenVLA Timing] encode_ms=10.9 http_infer_ms=291.8 total_ms=306.9 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:49,492 | INFO | [step 0004 candidate] raw=[0.657, 0.40861, -0.31062, 5e-05, 0.04517, 0.00013, 0.99608] delta_m=[0.03285, 0.02043, -0.01553] rot_rad=[2e-05, 0.02258, 6e-05] grip=+1
+2026-08-28 07:15:49,494 | DEBUG | [IK] positions=[0.05894, 0.28906, 0.11228, -1.9123, -0.09497, 2.20068, 1.01227] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:49,495 | INFO | [step 0004] raw=[0.657, 0.40861, -0.31062, 5e-05, 0.04517, 0.00013, 0.99608] delta_m=[0.03285, 0.02043, -0.01553] rot_rad=[2e-05, 0.02258, 6e-05] grip=+1 target=[-0.05091, 0.09411, 1.15872]
+2026-08-28 07:15:49,708 | INFO | [Stage] policy_step=0004 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:50,039 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=289.7 total_ms=302.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:50,040 | INFO | [step 0005 candidate] raw=[0.57781, 0.35435, -0.66988, 5e-05, -0.04659, 0.00013, 0.99608] delta_m=[0.02889, 0.01772, -0.03349] rot_rad=[2e-05, -0.02329, 6e-05] grip=+1
+2026-08-28 07:15:50,041 | DEBUG | [IK] positions=[0.07866, 0.39354, 0.11036, -1.85272, -0.11876, 2.26633, 1.04598] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:50,042 | INFO | [step 0005] raw=[0.57781, 0.35435, -0.66988, 5e-05, -0.04659, 0.00013, 0.99608] delta_m=[0.02889, 0.01772, -0.03349] rot_rad=[2e-05, -0.02329, 6e-05] grip=+1 target=[-0.02768, 0.10824, 1.12584]
+2026-08-28 07:15:50,254 | INFO | [Stage] policy_step=0005 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:50,573 | INFO | [OpenVLA Timing] encode_ms=11.0 http_infer_ms=273.9 total_ms=287.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:50,574 | INFO | [step 0006 candidate] raw=[0.36661, 0.10111, -0.93383, 5e-05, 4e-05, 0.00013, 0.99608] delta_m=[0.01833, 0.00506, -0.04669] rot_rad=[2e-05, 2e-05, 6e-05] grip=+1
+2026-08-28 07:15:50,575 | DEBUG | [IK] positions=[0.08688, 0.49831, 0.10059, -1.80765, -0.13066, 2.31718, 1.05392] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:50,576 | INFO | [step 0006] raw=[0.36661, 0.10111, -0.93383, 5e-05, 4e-05, 0.00013, 0.99608] delta_m=[0.01833, 0.00506, -0.04669] rot_rad=[2e-05, 2e-05, 6e-05] grip=+1 target=[-0.01446, 0.11006, 1.08237]
+2026-08-28 07:15:50,785 | INFO | [Stage] policy_step=0006 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:51,100 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=274.7 total_ms=287.3 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:51,101 | INFO | [step 0007 candidate] raw=[0.07621, 0.10714, -0.93383, 5e-05, -0.0511, -0.0154, 0.99608] delta_m=[0.00381, 0.00536, -0.04669] rot_rad=[2e-05, -0.02555, -0.0077] grip=+1
+2026-08-28 07:15:51,103 | DEBUG | [IK] positions=[0.09918, 0.56284, 0.09096, -1.82865, -0.15092, 2.42243, 1.08626] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:51,103 | INFO | [step 0007] raw=[0.07621, 0.10714, -0.93383, 5e-05, -0.0511, -0.0154, 0.99608] delta_m=[0.00381, 0.00536, -0.04669] rot_rad=[2e-05, -0.02555, -0.0077] grip=+1 target=[-0.01418, 0.1143, 1.04085]
+2026-08-28 07:15:51,318 | INFO | [Stage] policy_step=0007 phase=policy_step level=0 S1=unknown S2=unknown S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:51,639 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=281.6 total_ms=294.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:51,640 | INFO | [step 0008 candidate] raw=[-0.07558, 0.3242, -0.69921, 5e-05, -0.05862, 0.00013, 0.99608] delta_m=[-0.00378, 0.01621, -0.03496] rot_rad=[2e-05, -0.02931, 6e-05] grip=+1
+2026-08-28 07:15:51,642 | DEBUG | [IK] positions=[0.12772, 0.60684, 0.08304, -1.85146, -0.17512, 2.50824, 1.13105] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:51,642 | INFO | [step 0008] raw=[-0.07558, 0.3242, -0.69921, 5e-05, -0.05862, 0.00013, 0.99608] delta_m=[-0.00378, 0.01621, -0.03496] rot_rad=[2e-05, -0.02931, 6e-05] grip=+1 target=[-0.01931, 0.12933, 1.01087]
+2026-08-28 07:15:51,850 | INFO | [Stage] policy_step=0008 phase=policy_step level=0 S1=unknown S2=pass S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:52,173 | INFO | [OpenVLA Timing] encode_ms=11.2 http_infer_ms=278.4 total_ms=292.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:52,175 | INFO | [step 0009 candidate] raw=[-0.07558, 0.15538, -0.4206, 5e-05, 4e-05, -0.00505, 0.99608] delta_m=[-0.00378, 0.00777, -0.02103] rot_rad=[2e-05, 2e-05, -0.00253] grip=+1
+2026-08-28 07:15:52,177 | DEBUG | [IK] positions=[0.1364, 0.63761, 0.08144, -1.85134, -0.1802, 2.53017, 1.14578] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:52,177 | INFO | [step 0009] raw=[-0.07558, 0.15538, -0.4206, 5e-05, 4e-05, -0.00505, 0.99608] delta_m=[-0.00378, 0.00777, -0.02103] rot_rad=[2e-05, 2e-05, -0.00253] grip=+1 target=[-0.02338, 0.1342, 0.993]
+2026-08-28 07:15:52,386 | INFO | [Stage] policy_step=0009 phase=policy_step level=0 S1=unknown S2=pass S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:52,417 | INFO | [Camera Frame] policy_step=10 frame_index=11 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:15:52,726 | INFO | [OpenVLA Timing] encode_ms=12.3 http_infer_ms=293.4 total_ms=309.2 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:52,727 | INFO | [step 0010 candidate] raw=[-0.00299, 0.077, -0.93383, 5e-05, -0.05712, 0.00013, 0.99608] delta_m=[-0.00015, 0.00385, -0.04669] rot_rad=[2e-05, -0.02856, 6e-05] grip=+1
+2026-08-28 07:15:52,729 | DEBUG | [IK] positions=[0.15748, 0.72804, 0.05845, -1.8424, -0.20589, 2.63367, 1.1763] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:52,729 | INFO | [step 0010] raw=[-0.00299, 0.077, -0.93383, 5e-05, -0.05712, 0.00013, 0.99608] delta_m=[-0.00015, 0.00385, -0.04669] rot_rad=[2e-05, -0.02856, 6e-05] grip=+1 target=[-0.02402, 0.13652, 0.94738]
+2026-08-28 07:15:52,940 | INFO | [Stage] policy_step=0010 phase=policy_step level=0 S1=unknown S2=pass S3=unknown S4=unknown S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:53,267 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=282.9 total_ms=295.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:53,268 | INFO | [Close Transition] 1/6 at policy step 11
+2026-08-28 07:15:53,268 | INFO | [step 0011 candidate] raw=[-0.00299, 0.10714, -0.00268, -0.0132, 4e-05, 0.00013, 0.0] delta_m=[-0.00015, 0.00536, -0.00013] rot_rad=[-0.0066, 2e-05, 6e-05] grip=-1
+2026-08-28 07:15:53,268 | INFO | [Online Close Approach] step=11; keeping gripper OPEN until the predicted target settles
+2026-08-28 07:15:53,270 | DEBUG | [IK] positions=[0.16578, 0.71895, 0.05885, -1.83743, -0.20565, 2.60878, 1.18483] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:53,271 | INFO | [step 0011] raw=[-0.00299, 0.10714, -0.00268, -0.0132, 4e-05, 0.00013, 0.0] delta_m=[-0.00015, 0.00536, -0.00013] rot_rad=[-0.0066, 2e-05, 6e-05] grip=-1 target=[-0.02485, 0.14089, 0.95271]
+2026-08-28 07:15:53,480 | DEBUG | [IK] positions=[0.16607, 0.71865, 0.05845, -1.83842, -0.20598, 2.61071, 1.18525] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:53,500 | INFO | [Close Approach] target=[-0.024848, 0.140886, 0.952707] achieved=[-0.026042, 0.139715, 0.950552] position_error=0.00273 m rotation_error=0.254 deg steps=60
+2026-08-28 07:15:54,115 | INFO | [Startup Gripper] requested=CLOSED width=0.0000 measured_fingers=[0.00683, 0.006989]
+2026-08-28 07:15:54,115 | INFO | [Online Gripper] CLOSE applied after approach; position_error=0.00273 m rotation_error=0.254 deg
+2026-08-28 07:15:54,116 | INFO | [Grasp Diagnostic] phase=after_close_motion step=11 panda_hand=[-0.033436, 0.145338, 1.049718] right_gripper=[-0.02636, 0.139984, 0.950113] bowl=[-0.057737, 0.192841, 0.905624] right_bowl_distance=0.0759 m hand_bowl_distance=0.1537 m finger_q=[0.00683, 0.006989] grasp=object_between_fingers(gap=13.8mm) bindable_collision_prims=0 instanced_collision_prims=2 contact_material_bindings=2 contact_material=/World/Materials/OpenVLAFrankaFingerHighFriction
+2026-08-28 07:15:54,116 | INFO | [Grasp Diagnostic] gripper contact material bound paths=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+2026-08-28 07:15:54,122 | INFO | [Stage] policy_step=0011 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:54,443 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=279.8 total_ms=292.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:54,444 | INFO | [step 0012 candidate] raw=[-0.00299, -0.06771, 0.26127, 5e-05, 0.04968, -0.09564, 0.0] delta_m=[-0.00015, -0.00339, 0.01306] rot_rad=[2e-05, 0.02484, -0.04782] grip=-1
+2026-08-28 07:15:54,446 | DEBUG | [IK] positions=[0.1539, 0.69864, 0.06796, -1.83038, -0.19388, 2.55019, 1.21424] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:54,446 | INFO | [step 0012] raw=[-0.00299, -0.06771, 0.26127, 5e-05, 0.04968, -0.09564, 0.0] delta_m=[-0.00015, -0.00339, 0.01306] rot_rad=[2e-05, 0.02484, -0.04782] grip=-1 target=[-0.02651, 0.1366, 0.96318]
+2026-08-28 07:15:54,650 | INFO | [Stage] policy_step=0012 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:54,963 | INFO | [OpenVLA Timing] encode_ms=10.0 http_infer_ms=272.6 total_ms=285.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:54,964 | INFO | [step 0013 candidate] raw=[-0.00299, -0.03153, 0.31259, 5e-05, 0.05871, -0.11893, 0.0] delta_m=[-0.00015, -0.00158, 0.01563] rot_rad=[2e-05, 0.02935, -0.05947] grip=-1
+2026-08-28 07:15:54,966 | DEBUG | [IK] positions=[0.14637, 0.68095, 0.07674, -1.81633, -0.18277, 2.48513, 1.25207] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:54,966 | INFO | [step 0013] raw=[-0.00299, -0.03153, 0.31259, 5e-05, 0.05871, -0.11893, 0.0] delta_m=[-0.00015, -0.00158, 0.01563] rot_rad=[2e-05, 0.02935, -0.05947] grip=-1 target=[-0.02797, 0.13493, 0.97439]
+2026-08-28 07:15:55,174 | INFO | [Stage] policy_step=0013 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:55,514 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=297.7 total_ms=310.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:55,515 | INFO | [step 0014 candidate] raw=[-0.00299, -0.00139, 0.31259, 5e-05, 0.0557, -0.05293, 0.0] delta_m=[-0.00015, -7e-05, 0.01563] rot_rad=[2e-05, 0.02785, -0.02647] grip=-1
+2026-08-28 07:15:55,516 | DEBUG | [IK] positions=[0.14086, 0.66492, 0.08453, -1.80348, -0.17377, 2.42866, 1.25749] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:55,516 | INFO | [step 0014] raw=[-0.00299, -0.00139, 0.31259, 5e-05, 0.0557, -0.05293, 0.0] delta_m=[-0.00015, -7e-05, 0.01563] rot_rad=[2e-05, 0.02785, -0.02647] grip=-1 target=[-0.02938, 0.1344, 0.98516]
+2026-08-28 07:15:55,726 | INFO | [Stage] policy_step=0014 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:56,072 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=303.8 total_ms=316.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:56,072 | INFO | [step 0015 candidate] raw=[-0.00299, 0.08303, 0.4519, -0.0463, 4e-05, -0.02317, 0.0] delta_m=[-0.00015, 0.00415, 0.0226] rot_rad=[-0.02315, 2e-05, -0.01158] grip=-1
+2026-08-28 07:15:56,074 | DEBUG | [IK] positions=[0.1576, 0.63104, 0.07911, -1.80597, -0.19669, 2.38938, 1.293] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:56,074 | INFO | [step 0015] raw=[-0.00299, 0.08303, 0.4519, -0.0463, 4e-05, -0.02317, 0.0] delta_m=[-0.00015, 0.00415, 0.0226] rot_rad=[-0.02315, 2e-05, -0.01158] grip=-1 target=[-0.03074, 0.13783, 1.00287]
+2026-08-28 07:15:56,281 | INFO | [Stage] policy_step=0015 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:56,605 | INFO | [OpenVLA Timing] encode_ms=12.1 http_infer_ms=283.2 total_ms=298.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:56,606 | INFO | [step 0016 candidate] raw=[-0.00299, 0.10714, 0.66453, 5e-05, 4e-05, -0.0387, 0.0] delta_m=[-0.00015, 0.00536, 0.03323] rot_rad=[2e-05, 2e-05, -0.01935] grip=-1
+2026-08-28 07:15:56,608 | DEBUG | [IK] positions=[0.15531, 0.582, 0.09051, -1.80686, -0.18713, 2.33558, 1.30646] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:56,608 | INFO | [step 0016] raw=[-0.00299, 0.10714, 0.66453, 5e-05, 4e-05, -0.0387, 0.0] delta_m=[-0.00015, 0.00536, 0.03323] rot_rad=[2e-05, 2e-05, -0.01935] grip=-1 target=[-0.03204, 0.14174, 1.03009]
+2026-08-28 07:15:56,822 | INFO | [Stage] policy_step=0016 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:57,160 | INFO | [OpenVLA Timing] encode_ms=10.6 http_infer_ms=294.0 total_ms=307.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:57,160 | INFO | [step 0017 candidate] raw=[0.31381, 0.36038, 0.92848, -0.0463, 0.03915, 0.00013, 0.0] delta_m=[0.01569, 0.01802, 0.04642] rot_rad=[-0.02315, 0.01958, 6e-05] grip=-1
+2026-08-28 07:15:57,162 | DEBUG | [IK] positions=[0.17919, 0.58188, 0.09875, -1.68595, -0.1926, 2.18254, 1.31863] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:57,162 | INFO | [step 0017] raw=[0.31381, 0.36038, 0.92848, -0.0463, 0.03915, 0.00013, 0.0] delta_m=[0.01569, 0.01802, 0.04642] rot_rad=[-0.02315, 0.01958, 6e-05] grip=-1 target=[-0.01728, 0.15849, 1.06885]
+2026-08-28 07:15:57,379 | INFO | [Stage] policy_step=0017 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:57,709 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=287.4 total_ms=300.3 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:57,710 | INFO | [step 0018 candidate] raw=[0.59761, 0.31214, 0.68652, -0.08686, 4e-05, 0.00013, 0.0] delta_m=[0.02988, 0.01561, 0.03433] rot_rad=[-0.04343, 2e-05, 6e-05] grip=-1
+2026-08-28 07:15:57,712 | DEBUG | [IK] positions=[0.20936, 0.64536, 0.09225, -1.50928, -0.22054, 2.05325, 1.33627] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:57,712 | INFO | [step 0018] raw=[0.59761, 0.31214, 0.68652, -0.08686, 4e-05, 0.00013, 0.0] delta_m=[0.02988, 0.01561, 0.03433] rot_rad=[-0.04343, 2e-05, 6e-05] grip=-1 target=[0.00952, 0.17106, 1.09294]
+2026-08-28 07:15:57,931 | INFO | [Stage] policy_step=0018 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:58,251 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=276.7 total_ms=290.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:58,252 | INFO | [step 0019 candidate] raw=[0.6966, 0.49303, 0.46657, 5e-05, 0.10534, 0.00013, 0.0] delta_m=[0.03483, 0.02465, 0.02333] rot_rad=[2e-05, 0.05267, 6e-05] grip=-1
+2026-08-28 07:15:58,253 | DEBUG | [IK] positions=[0.23376, 0.7995, 0.09814, -1.19629, -0.19077, 1.84226, 1.30731] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:58,254 | INFO | [step 0019] raw=[0.6966, 0.49303, 0.46657, 5e-05, 0.10534, 0.00013, 0.0] delta_m=[0.03483, 0.02465, 0.02333] rot_rad=[2e-05, 0.05267, 6e-05] grip=-1 target=[0.03909, 0.19314, 1.10757]
+2026-08-28 07:15:58,463 | INFO | [Stage] policy_step=0019 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:58,491 | INFO | [Camera Frame] policy_step=20 frame_index=21 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:15:58,782 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=277.6 total_ms=290.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:58,783 | INFO | [step 0020 candidate] raw=[0.6966, -0.2305, -0.22264, 0.07206, -0.09924, -0.02058, 0.0] delta_m=[0.03483, -0.01153, -0.01113] rot_rad=[0.03603, -0.04962, -0.01029] grip=-1
+2026-08-28 07:15:58,785 | DEBUG | [IK] positions=[0.2061, 0.87551, 0.09077, -1.1209, -0.1793, 1.90669, 1.28181] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:58,785 | INFO | [step 0020] raw=[0.6966, -0.2305, -0.22264, 0.07206, -0.09924, -0.02058, 0.0] delta_m=[0.03483, -0.01153, -0.01113] rot_rad=[0.03603, -0.04962, -0.01029] grip=-1 target=[0.0687, 0.1777, 1.08889]
+2026-08-28 07:15:58,993 | INFO | [Stage] policy_step=0020 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:59,306 | INFO | [OpenVLA Timing] encode_ms=11.6 http_infer_ms=269.2 total_ms=283.3 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:59,307 | INFO | [step 0021 candidate] raw=[0.43921, -0.00139, 0.53255, 5e-05, 0.04366, -0.14093, 0.0] delta_m=[0.02196, -7e-05, 0.02663] rot_rad=[2e-05, 0.02183, -0.07047] grip=-1
+2026-08-28 07:15:59,308 | DEBUG | [IK] positions=[0.21696, 1.00881, 0.09126, -0.81463, -0.1676, 1.69321, 1.31568] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:59,309 | INFO | [step 0021] raw=[0.43921, -0.00139, 0.53255, 5e-05, 0.04366, -0.14093, 0.0] delta_m=[0.02196, -7e-05, 0.02663] rot_rad=[2e-05, 0.02183, -0.07047] grip=-1 target=[0.08412, 0.17932, 1.11276]
+2026-08-28 07:15:59,519 | INFO | [Stage] policy_step=0021 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:15:59,865 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=303.8 total_ms=316.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:15:59,866 | INFO | [step 0022 candidate] raw=[0.58441, -0.38124, -0.47192, 0.10351, -0.02102, 0.09071, 0.0] delta_m=[0.02922, -0.01906, -0.0236] rot_rad=[0.05176, -0.01051, 0.04536] grip=-1
+2026-08-28 07:15:59,868 | DEBUG | [IK] positions=[0.19521, 1.24932, 0.08724, -0.46602, -0.13602, 1.62054, 1.19545] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:15:59,868 | INFO | [step 0022] raw=[0.58441, -0.38124, -0.47192, 0.10351, -0.02102, 0.09071, 0.0] delta_m=[0.02922, -0.01906, -0.0236] rot_rad=[0.05176, -0.01051, 0.04536] grip=-1 target=[0.10994, 0.16031, 1.07955]
+2026-08-28 07:16:00,082 | INFO | [Stage] policy_step=0022 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:00,392 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=270.5 total_ms=283.3 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:00,394 | INFO | [step 0023 candidate] raw=[-0.00299, -0.00139, -0.93383, 0.06213, -0.07818, -0.1034, 0.99608] delta_m=[-0.00015, -7e-05, -0.04669] rot_rad=[0.03106, -0.03909, -0.0517] grip=+1
+2026-08-28 07:16:00,395 | DEBUG | [IK] positions=[0.17526, 1.12665, 0.09097, -0.82192, -0.12213, 1.88095, 1.27408] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:00,396 | INFO | [step 0023] raw=[-0.00299, -0.00139, -0.93383, 0.06213, -0.07818, -0.1034, 0.99608] delta_m=[-0.00015, -7e-05, -0.04669] rot_rad=[0.03106, -0.03909, -0.0517] grip=+1 target=[0.10551, 0.1635, 1.03031]
+2026-08-28 07:16:00,598 | INFO | [Stage] policy_step=0023 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:00,921 | INFO | [OpenVLA Timing] encode_ms=11.0 http_infer_ms=279.8 total_ms=293.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:00,922 | INFO | [step 0024 candidate] raw=[-0.74217, 0.05891, -0.93383, 5e-05, 4e-05, 0.00013, 0.99608] delta_m=[-0.03711, 0.00295, -0.04669] rot_rad=[2e-05, 2e-05, 6e-05] grip=+1
+2026-08-28 07:16:00,924 | DEBUG | [IK] positions=[0.17431, 1.0081, 0.08923, -1.15824, -0.12801, 2.08067, 1.30013] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:00,924 | INFO | [step 0024] raw=[-0.74217, 0.05891, -0.93383, 5e-05, 4e-05, 0.00013, 0.99608] delta_m=[-0.03711, 0.00295, -0.04669] rot_rad=[2e-05, 2e-05, 6e-05] grip=+1 target=[0.06775, 0.16637, 0.9846]
+2026-08-28 07:16:01,142 | INFO | [Stage] policy_step=0024 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:01,473 | INFO | [OpenVLA Timing] encode_ms=13.5 http_infer_ms=285.6 total_ms=302.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:01,474 | INFO | [step 0025 candidate] raw=[-0.14818, -0.1883, -0.01001, 0.02654, 4e-05, 0.00013, 0.99608] delta_m=[-0.00741, -0.00941, -0.0005] rot_rad=[0.01327, 2e-05, 6e-05] grip=+1
+2026-08-28 07:16:01,476 | DEBUG | [IK] positions=[0.15585, 0.99251, 0.09312, -1.18246, -0.11696, 2.08572, 1.27818] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:01,476 | INFO | [step 0025] raw=[-0.14818, -0.1883, -0.01001, 0.02654, 4e-05, 0.00013, 0.99608] delta_m=[-0.00741, -0.00941, -0.0005] rot_rad=[0.01327, 2e-05, 6e-05] grip=+1 target=[0.06615, 0.15668, 0.98616]
+2026-08-28 07:16:01,698 | INFO | [Stage] policy_step=0025 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:01,990 | INFO | [OpenVLA Timing] encode_ms=10.8 http_infer_ms=250.4 total_ms=263.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:01,991 | INFO | [Close Transition] 2/6 at policy step 26
+2026-08-28 07:16:01,991 | INFO | [step 0026 candidate] raw=[-0.29998, -0.00139, -0.47925, 5e-05, -0.09773, 0.0273, 0.0] delta_m=[-0.015, -7e-05, -0.02396] rot_rad=[2e-05, -0.04887, 0.01365] grip=-1
+2026-08-28 07:16:01,992 | INFO | [Online Close Approach] step=26; keeping gripper OPEN until the predicted target settles
+2026-08-28 07:16:01,993 | DEBUG | [IK] positions=[0.1612, 0.95968, 0.08633, -1.33229, -0.13754, 2.24277, 1.29532] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:01,993 | INFO | [step 0026] raw=[-0.29998, -0.00139, -0.47925, 5e-05, -0.09773, 0.0273, 0.0] delta_m=[-0.015, -7e-05, -0.02396] rot_rad=[2e-05, -0.04887, 0.01365] grip=-1 target=[0.05061, 0.15779, 0.9578]
+2026-08-28 07:16:02,219 | DEBUG | [IK] positions=[0.16144, 0.96033, 0.0861, -1.33079, -0.13711, 2.24082, 1.29388] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:02,240 | INFO | [Close Approach] target=[0.050611, 0.157787, 0.957799] achieved=[0.051655, 0.157515, 0.957591] position_error=0.00110 m rotation_error=0.786 deg steps=60
+2026-08-28 07:16:02,837 | INFO | [Startup Gripper] requested=CLOSED width=0.0000 measured_fingers=[0.00027, 0.00027]
+2026-08-28 07:16:02,837 | INFO | [Online Gripper] CLOSE applied after approach; position_error=0.00110 m rotation_error=0.786 deg
+2026-08-28 07:16:02,837 | INFO | [Grasp Diagnostic] phase=after_close_motion step=26 panda_hand=[0.052743, 0.162036, 1.053223] right_gripper=[0.04857, 0.157433, 0.953417] bowl=[-0.021663, 0.091738, 0.897925] right_bowl_distance=0.1110 m hand_bowl_distance=0.1860 m finger_q=[0.00027, 0.00027] grasp=closed_on_empty_space bindable_collision_prims=0 instanced_collision_prims=2 contact_material_bindings=2 contact_material=/World/Materials/OpenVLAFrankaFingerHighFriction
+2026-08-28 07:16:02,838 | INFO | [Grasp Diagnostic] gripper contact material bound paths=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+2026-08-28 07:16:02,844 | INFO | [Stage] policy_step=0026 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:03,185 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=295.6 total_ms=308.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:03,186 | INFO | [step 0027 candidate] raw=[-0.09538, -0.00139, -0.00268, -0.02478, -0.0872, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01239, -0.0436, 6e-05] grip=-1
+2026-08-28 07:16:03,187 | DEBUG | [IK] positions=[0.17006, 0.92919, 0.07631, -1.41012, -0.16226, 2.31994, 1.32302] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:03,187 | INFO | [step 0027] raw=[-0.09538, -0.00139, -0.00268, -0.02478, -0.0872, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01239, -0.0436, 6e-05] grip=-1 target=[0.0438, 0.15736, 0.95328]
+2026-08-28 07:16:03,401 | INFO | [Stage] policy_step=0027 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:03,721 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=279.0 total_ms=291.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:03,722 | INFO | [step 0028 candidate] raw=[-0.09538, -0.00139, -0.00268, -0.02478, -0.0857, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01239, -0.04285, 6e-05] grip=-1
+2026-08-28 07:16:03,723 | DEBUG | [IK] positions=[0.17961, 0.90701, 0.06558, -1.46976, -0.18464, 2.38255, 1.35028] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:03,724 | INFO | [step 0028] raw=[-0.09538, -0.00139, -0.00268, -0.02478, -0.0857, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01239, -0.04285, 6e-05] grip=-1 target=[0.03818, 0.15699, 0.9496]
+2026-08-28 07:16:03,932 | INFO | [Stage] policy_step=0028 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:04,271 | INFO | [OpenVLA Timing] encode_ms=11.1 http_infer_ms=291.0 total_ms=304.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:04,271 | INFO | [step 0029 candidate] raw=[-0.09538, -0.00139, -0.00268, -0.02809, 4e-05, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01405, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:04,274 | DEBUG | [IK] positions=[0.18588, 0.90392, 0.06117, -1.48213, -0.19312, 2.37667, 1.36055] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:04,274 | INFO | [step 0029] raw=[-0.09538, -0.00139, -0.00268, -0.02809, 4e-05, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01405, 2e-05, 6e-05] grip=-1 target=[0.0326, 0.15661, 0.94614]
+2026-08-28 07:16:04,492 | INFO | [Stage] policy_step=0029 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:04,522 | INFO | [Camera Frame] policy_step=30 frame_index=31 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:04,826 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=291.0 total_ms=303.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:04,827 | INFO | [step 0030 candidate] raw=[-0.09538, -0.00139, -0.00268, -0.02809, 4e-05, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01405, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:04,828 | DEBUG | [IK] positions=[0.19272, 0.89825, 0.05593, -1.50071, -0.20351, 2.38001, 1.3736] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:04,829 | INFO | [step 0030] raw=[-0.09538, -0.00139, -0.00268, -0.02809, 4e-05, 0.00013, 0.0] delta_m=[-0.00477, -7e-05, -0.00013] rot_rad=[-0.01405, 2e-05, 6e-05] grip=-1 target=[0.02699, 0.15624, 0.94283]
+2026-08-28 07:16:05,041 | INFO | [Stage] policy_step=0030 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:05,379 | INFO | [OpenVLA Timing] encode_ms=10.0 http_infer_ms=296.0 total_ms=308.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:05,380 | INFO | [step 0031 candidate] raw=[-0.02938, 0.03479, -0.14199, -0.05872, 4e-05, 0.00013, 0.0] delta_m=[-0.00147, 0.00174, -0.0071] rot_rad=[-0.02936, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:05,382 | DEBUG | [IK] positions=[0.21022, 0.91946, 0.04352, -1.48783, -0.22577, 2.37393, 1.39921] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:05,382 | INFO | [step 0031] raw=[-0.02938, 0.03479, -0.14199, -0.05872, 4e-05, 0.00013, 0.0] delta_m=[-0.00147, 0.00174, -0.0071] rot_rad=[-0.02936, 2e-05, 6e-05] grip=-1 target=[0.02469, 0.15769, 0.93264]
+2026-08-28 07:16:05,592 | INFO | [Stage] policy_step=0031 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:05,902 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=268.5 total_ms=281.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:05,903 | INFO | [step 0032 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.00376, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00188] grip=-1
+2026-08-28 07:16:05,905 | DEBUG | [IK] positions=[0.20724, 0.92074, 0.0456, -1.49058, -0.22134, 2.37476, 1.39471] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:05,905 | INFO | [step 0032] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.00376, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00188] grip=-1 target=[0.02314, 0.15703, 0.93054]
+2026-08-28 07:16:06,122 | INFO | [Stage] policy_step=0032 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:06,431 | INFO | [OpenVLA Timing] encode_ms=10.2 http_infer_ms=268.3 total_ms=281.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:06,433 | INFO | [step 0033 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.00376, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00188] grip=-1
+2026-08-28 07:16:06,434 | DEBUG | [IK] positions=[0.20725, 0.92451, 0.04555, -1.49164, -0.22088, 2.37472, 1.39472] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:06,434 | INFO | [step 0033] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.00376, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00188] grip=-1 target=[0.0215, 0.15669, 0.92748]
+2026-08-28 07:16:06,654 | INFO | [Stage] policy_step=0033 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:06,983 | INFO | [OpenVLA Timing] encode_ms=9.7 http_infer_ms=286.8 total_ms=299.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:06,984 | INFO | [step 0034 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.0827, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.04135] grip=-1
+2026-08-28 07:16:06,985 | DEBUG | [IK] positions=[0.20622, 0.92917, 0.04683, -1.48897, -0.21864, 2.36919, 1.43347] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:06,986 | INFO | [step 0034] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.0827, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.04135] grip=-1 target=[0.0202, 0.1565, 0.92498]
+2026-08-28 07:16:07,201 | INFO | [Stage] policy_step=0034 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:07,527 | INFO | [OpenVLA Timing] encode_ms=10.0 http_infer_ms=283.6 total_ms=296.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:07,527 | INFO | [step 0035 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1
+2026-08-28 07:16:07,529 | DEBUG | [IK] positions=[0.20604, 0.93137, 0.04678, -1.48916, -0.21929, 2.36914, 1.43942] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:07,529 | INFO | [step 0035] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1 target=[0.01948, 0.15613, 0.92337]
+2026-08-28 07:16:07,739 | INFO | [Stage] policy_step=0035 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:08,069 | INFO | [OpenVLA Timing] encode_ms=10.9 http_infer_ms=287.2 total_ms=301.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:08,070 | INFO | [Close Transition] 3/6 at policy step 36
+2026-08-28 07:16:08,070 | INFO | [step 0036 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:08,070 | INFO | [Online Close Approach] step=36; keeping gripper OPEN until the predicted target settles
+2026-08-28 07:16:08,072 | DEBUG | [IK] positions=[0.20411, 0.93283, 0.04747, -1.48876, -0.20456, 2.37272, 1.43876] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:08,072 | INFO | [step 0036] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.01963, 0.15663, 0.92267]
+2026-08-28 07:16:08,289 | DEBUG | [IK] positions=[0.20235, 0.9336, 0.0481, -1.48831, -0.19284, 2.37676, 1.42699] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:08,308 | INFO | [Close Approach] target=[0.019625, 0.156627, 0.922673] achieved=[0.020239, 0.157006, 0.922441] position_error=0.00076 m rotation_error=0.613 deg steps=60
+2026-08-28 07:16:08,930 | INFO | [Startup Gripper] requested=CLOSED width=0.0000 measured_fingers=[-1.2e-05, -8e-06]
+2026-08-28 07:16:08,930 | INFO | [Online Gripper] CLOSE applied after approach; position_error=0.00076 m rotation_error=0.613 deg
+2026-08-28 07:16:08,931 | INFO | [Grasp Diagnostic] phase=after_close_motion step=36 panda_hand=[0.021694, 0.16712, 1.022025] right_gripper=[0.020589, 0.156959, 0.922549] bowl=[-0.023193, 0.089758, 0.897922] right_bowl_distance=0.0839 m hand_bowl_distance=0.1530 m finger_q=[-1.2e-05, -8e-06] grasp=closed_on_empty_space bindable_collision_prims=0 instanced_collision_prims=2 contact_material_bindings=2 contact_material=/World/Materials/OpenVLAFrankaFingerHighFriction
+2026-08-28 07:16:08,931 | INFO | [Grasp Diagnostic] gripper contact material bound paths=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+2026-08-28 07:16:08,938 | INFO | [Stage] policy_step=0036 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:09,262 | INFO | [OpenVLA Timing] encode_ms=10.0 http_infer_ms=280.5 total_ms=293.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:09,263 | INFO | [step 0037 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:09,265 | DEBUG | [IK] positions=[0.20206, 0.93464, 0.04836, -1.48708, -0.1959, 2.37595, 1.43911] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:09,265 | INFO | [step 0037] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02035, 0.15676, 0.92227]
+2026-08-28 07:16:09,483 | INFO | [Stage] policy_step=0037 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:09,799 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=276.1 total_ms=288.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:09,800 | INFO | [step 0038 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:09,801 | DEBUG | [IK] positions=[0.20189, 0.93543, 0.04858, -1.48602, -0.19855, 2.37523, 1.44933] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:09,801 | INFO | [step 0038] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02049, 0.15658, 0.9221]
+2026-08-28 07:16:10,013 | INFO | [Stage] policy_step=0038 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:10,329 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=272.2 total_ms=285.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:10,330 | INFO | [step 0039 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1
+2026-08-28 07:16:10,331 | DEBUG | [IK] positions=[0.20206, 0.93614, 0.04886, -1.48484, -0.20128, 2.37463, 1.45924] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:10,331 | INFO | [step 0039] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1 target=[0.02068, 0.15668, 0.92206]
+2026-08-28 07:16:10,541 | INFO | [Stage] policy_step=0039 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:10,574 | INFO | [Camera Frame] policy_step=40 frame_index=41 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:10,870 | INFO | [OpenVLA Timing] encode_ms=10.8 http_infer_ms=281.5 total_ms=295.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:10,872 | INFO | [step 0040 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1
+2026-08-28 07:16:10,873 | DEBUG | [IK] positions=[0.20092, 0.93691, 0.04929, -1.48446, -0.19501, 2.37667, 1.46293] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:10,873 | INFO | [step 0040] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1 target=[0.02092, 0.15681, 0.92178]
+2026-08-28 07:16:11,089 | INFO | [Stage] policy_step=0040 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:11,417 | INFO | [OpenVLA Timing] encode_ms=11.0 http_infer_ms=285.6 total_ms=300.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:11,418 | INFO | [Close Transition] 4/6 at policy step 41
+2026-08-28 07:16:11,418 | INFO | [step 0041 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:11,418 | INFO | [Online Close Approach] step=41; keeping gripper OPEN until the predicted target settles
+2026-08-28 07:16:11,420 | DEBUG | [IK] positions=[0.19998, 0.93746, 0.04966, -1.48405, -0.19078, 2.37845, 1.4674] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:11,420 | INFO | [step 0041] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02124, 0.15688, 0.92167]
+2026-08-28 07:16:11,637 | DEBUG | [IK] positions=[0.19906, 0.93775, 0.04992, -1.48391, -0.18915, 2.38028, 1.46102] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:11,661 | INFO | [Close Approach] target=[0.021243, 0.156875, 0.921673] achieved=[0.02183, 0.156845, 0.921828] position_error=0.00061 m rotation_error=0.327 deg steps=60
+2026-08-28 07:16:12,283 | INFO | [Startup Gripper] requested=CLOSED width=0.0000 measured_fingers=[-1.2e-05, -1e-06]
+2026-08-28 07:16:12,283 | INFO | [Online Gripper] CLOSE applied after approach; position_error=0.00061 m rotation_error=0.327 deg
+2026-08-28 07:16:12,284 | INFO | [Grasp Diagnostic] phase=after_close_motion step=41 panda_hand=[0.022789, 0.167099, 1.021495] right_gripper=[0.021998, 0.157311, 0.921978] bowl=[-0.023127, 0.089694, 0.897922] right_bowl_distance=0.0848 m hand_bowl_distance=0.1529 m finger_q=[-1.2e-05, -1e-06] grasp=closed_on_empty_space bindable_collision_prims=0 instanced_collision_prims=2 contact_material_bindings=2 contact_material=/World/Materials/OpenVLAFrankaFingerHighFriction
+2026-08-28 07:16:12,284 | INFO | [Grasp Diagnostic] gripper contact material bound paths=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+2026-08-28 07:16:12,291 | INFO | [Stage] policy_step=0041 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:12,608 | INFO | [OpenVLA Timing] encode_ms=11.2 http_infer_ms=272.7 total_ms=287.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:12,609 | INFO | [step 0042 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:12,611 | DEBUG | [IK] positions=[0.19996, 0.93821, 0.05023, -1.48257, -0.19433, 2.37952, 1.47287] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:12,611 | INFO | [step 0042] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02188, 0.15715, 0.92185]
+2026-08-28 07:16:12,835 | INFO | [Stage] policy_step=0042 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:13,163 | INFO | [OpenVLA Timing] encode_ms=11.4 http_infer_ms=284.3 total_ms=298.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:13,164 | INFO | [step 0043 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:13,166 | DEBUG | [IK] positions=[0.2008, 0.93871, 0.0505, -1.48144, -0.19888, 2.37879, 1.48301] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:13,166 | INFO | [step 0043] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02203, 0.15756, 0.92193]
+2026-08-28 07:16:13,373 | INFO | [Stage] policy_step=0043 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:13,704 | INFO | [OpenVLA Timing] encode_ms=10.2 http_infer_ms=286.8 total_ms=299.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:13,705 | INFO | [step 0044 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:13,706 | DEBUG | [IK] positions=[0.20172, 0.93926, 0.05084, -1.48019, -0.20253, 2.37828, 1.4927] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:13,706 | INFO | [step 0044] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02222, 0.15818, 0.92203]
+2026-08-28 07:16:13,931 | INFO | [Stage] policy_step=0044 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:14,253 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=280.8 total_ms=293.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:14,254 | INFO | [step 0045 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:14,256 | DEBUG | [IK] positions=[0.20058, 0.94016, 0.05095, -1.4795, -0.20462, 2.37748, 1.50307] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:14,256 | INFO | [step 0045] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02231, 0.15725, 0.92163]
+2026-08-28 07:16:14,475 | INFO | [Stage] policy_step=0045 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:14,822 | INFO | [OpenVLA Timing] encode_ms=12.1 http_infer_ms=301.1 total_ms=315.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:14,822 | INFO | [step 0046 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:14,824 | DEBUG | [IK] positions=[0.20018, 0.94085, 0.05115, -1.47857, -0.20717, 2.37684, 1.51309] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:14,824 | INFO | [step 0046] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02248, 0.1569, 0.92149]
+2026-08-28 07:16:15,038 | INFO | [Stage] policy_step=0046 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:15,366 | INFO | [OpenVLA Timing] encode_ms=11.2 http_infer_ms=285.1 total_ms=299.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:15,367 | INFO | [step 0047 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:15,369 | DEBUG | [IK] positions=[0.20033, 0.94147, 0.05138, -1.47765, -0.21049, 2.37615, 1.52311] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:15,369 | INFO | [step 0047] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02259, 0.15688, 0.92139]
+2026-08-28 07:16:15,592 | INFO | [Stage] policy_step=0047 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:15,928 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=292.2 total_ms=305.3 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:15,929 | INFO | [step 0048 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:15,930 | DEBUG | [IK] positions=[0.20044, 0.94203, 0.05159, -1.47676, -0.21393, 2.3754, 1.5332] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:15,931 | INFO | [step 0048] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02271, 0.15682, 0.92133]
+2026-08-28 07:16:16,151 | INFO | [Stage] policy_step=0048 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:16,481 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=286.7 total_ms=299.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:16,482 | INFO | [step 0049 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:16,484 | DEBUG | [IK] positions=[0.20077, 0.94254, 0.05176, -1.47606, -0.2181, 2.37454, 1.54342] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:16,484 | INFO | [step 0049] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02274, 0.1568, 0.92122]
+2026-08-28 07:16:16,695 | INFO | [Stage] policy_step=0049 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:16,723 | INFO | [Camera Frame] policy_step=50 frame_index=51 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:17,024 | INFO | [OpenVLA Timing] encode_ms=12.8 http_infer_ms=284.3 total_ms=300.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:17,025 | INFO | [step 0050 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:17,026 | DEBUG | [IK] positions=[0.2012, 0.94299, 0.05195, -1.4753, -0.22224, 2.37369, 1.55357] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:17,027 | INFO | [step 0050] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.0228, 0.15687, 0.92117]
+2026-08-28 07:16:17,245 | INFO | [Stage] policy_step=0050 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:17,575 | INFO | [OpenVLA Timing] encode_ms=12.0 http_infer_ms=282.4 total_ms=298.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:17,576 | INFO | [step 0051 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:17,577 | DEBUG | [IK] positions=[0.20198, 0.94308, 0.05234, -1.47383, -0.22556, 2.37312, 1.56333] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:17,578 | INFO | [step 0051] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02322, 0.15749, 0.92168]
+2026-08-28 07:16:17,792 | INFO | [Stage] policy_step=0051 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:18,117 | INFO | [OpenVLA Timing] encode_ms=11.1 http_infer_ms=281.2 total_ms=295.2 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:18,118 | INFO | [step 0052 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:18,119 | DEBUG | [IK] positions=[0.20273, 0.94355, 0.05261, -1.47288, -0.22881, 2.37241, 1.57326] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:18,119 | INFO | [step 0052] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.0233, 0.15793, 0.92171]
+2026-08-28 07:16:18,336 | INFO | [Stage] policy_step=0052 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:18,671 | INFO | [OpenVLA Timing] encode_ms=11.0 http_infer_ms=291.9 total_ms=305.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:18,672 | INFO | [step 0053 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:18,673 | DEBUG | [IK] positions=[0.20297, 0.94431, 0.05278, -1.47228, -0.23197, 2.37159, 1.58336] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:18,674 | INFO | [step 0053] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.0232, 0.15789, 0.92138]
+2026-08-28 07:16:18,881 | INFO | [Stage] policy_step=0053 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:19,204 | INFO | [OpenVLA Timing] encode_ms=11.1 http_infer_ms=278.0 total_ms=292.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:19,205 | INFO | [step 0054 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:19,206 | DEBUG | [IK] positions=[0.20358, 0.94469, 0.05315, -1.47099, -0.23474, 2.37092, 1.59328] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:19,207 | INFO | [step 0054] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02345, 0.15837, 0.9216]
+2026-08-28 07:16:19,412 | INFO | [Stage] policy_step=0054 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:19,733 | INFO | [OpenVLA Timing] encode_ms=10.7 http_infer_ms=276.4 total_ms=290.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:19,735 | INFO | [step 0055 candidate] raw=[-0.00299, -0.07977, -0.00268, 0.01412, 4e-05, -0.03482, 0.0] delta_m=[-0.00015, -0.00399, -0.00013] rot_rad=[0.00706, 2e-05, -0.01741] grip=-1
+2026-08-28 07:16:19,737 | DEBUG | [IK] positions=[0.19526, 0.94216, 0.05641, -1.47557, -0.23139, 2.37488, 1.59676] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:19,737 | INFO | [step 0055] raw=[-0.00299, -0.07977, -0.00268, 0.01412, 4e-05, -0.03482, 0.0] delta_m=[-0.00015, -0.00399, -0.00013] rot_rad=[0.00706, 2e-05, -0.01741] grip=-1 target=[0.02375, 0.15522, 0.92188]
+2026-08-28 07:16:19,953 | INFO | [Stage] policy_step=0055 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:20,303 | INFO | [OpenVLA Timing] encode_ms=11.1 http_infer_ms=304.1 total_ms=318.2 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:20,304 | INFO | [step 0056 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:20,305 | DEBUG | [IK] positions=[0.19969, 0.94318, 0.05664, -1.47262, -0.23839, 2.37285, 1.60831] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:20,306 | INFO | [step 0056] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02381, 0.15788, 0.92224]
+2026-08-28 07:16:20,524 | INFO | [Stage] policy_step=0056 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:20,844 | INFO | [OpenVLA Timing] encode_ms=10.9 http_infer_ms=277.9 total_ms=291.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:20,845 | INFO | [step 0057 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:20,847 | DEBUG | [IK] positions=[0.20094, 0.94418, 0.05709, -1.47138, -0.24132, 2.37225, 1.61808] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:20,847 | INFO | [step 0057] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02375, 0.1588, 0.92203]
+2026-08-28 07:16:21,059 | INFO | [Stage] policy_step=0057 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:21,380 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=275.9 total_ms=288.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:21,381 | INFO | [step 0058 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:21,382 | DEBUG | [IK] positions=[0.20149, 0.94494, 0.05746, -1.47023, -0.24322, 2.37178, 1.62768] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:21,383 | INFO | [step 0058] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02384, 0.15928, 0.92194]
+2026-08-28 07:16:21,596 | INFO | [Stage] policy_step=0058 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:21,919 | INFO | [OpenVLA Timing] encode_ms=10.8 http_infer_ms=279.9 total_ms=293.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:21,920 | INFO | [step 0059 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01799, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.009] grip=-1
+2026-08-28 07:16:21,922 | DEBUG | [IK] positions=[0.2018, 0.94556, 0.05767, -1.46975, -0.24567, 2.37205, 1.62554] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:21,923 | INFO | [step 0059] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01799, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.009] grip=-1 target=[0.02375, 0.15941, 0.9216]
+2026-08-28 07:16:22,146 | INFO | [Stage] policy_step=0059 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:22,181 | INFO | [Camera Frame] policy_step=60 frame_index=61 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:22,469 | INFO | [OpenVLA Timing] encode_ms=10.4 http_infer_ms=274.5 total_ms=287.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:22,470 | INFO | [step 0060 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:22,472 | DEBUG | [IK] positions=[0.20208, 0.94638, 0.05791, -1.46893, -0.248, 2.37111, 1.63752] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:22,472 | INFO | [step 0060] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02382, 0.15959, 0.92144]
+2026-08-28 07:16:22,683 | INFO | [Stage] policy_step=0060 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:23,003 | INFO | [OpenVLA Timing] encode_ms=12.0 http_infer_ms=272.4 total_ms=287.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:23,004 | INFO | [step 0061 candidate] raw=[-0.00299, -0.01345, 0.07797, -0.01733, 0.07976, 0.00013, 0.0] delta_m=[-0.00015, -0.00067, 0.0039] rot_rad=[-0.00867, 0.03988, 6e-05] grip=-1
+2026-08-28 07:16:23,005 | DEBUG | [IK] positions=[0.20073, 0.95606, 0.06362, -1.42809, -0.24005, 2.30145, 1.61858] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:23,006 | INFO | [step 0061] raw=[-0.00299, -0.01345, 0.07797, -0.01733, 0.07976, 0.00013, 0.0] delta_m=[-0.00015, -0.00067, 0.0039] rot_rad=[-0.00867, 0.03988, 6e-05] grip=-1 target=[0.02413, 0.15928, 0.92576]
+2026-08-28 07:16:23,221 | INFO | [Stage] policy_step=0061 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:23,552 | INFO | [OpenVLA Timing] encode_ms=11.4 http_infer_ms=287.8 total_ms=302.2 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:23,553 | INFO | [step 0062 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:23,555 | DEBUG | [IK] positions=[0.20202, 0.95707, 0.06307, -1.4339, -0.24384, 2.3113, 1.63405] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:23,555 | INFO | [step 0062] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02324, 0.15985, 0.92347]
+2026-08-28 07:16:23,765 | INFO | [Stage] policy_step=0062 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:24,083 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=276.4 total_ms=289.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:24,084 | INFO | [step 0063 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:24,086 | DEBUG | [IK] positions=[0.20284, 0.95878, 0.06361, -1.43243, -0.24509, 2.31054, 1.64427] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:24,087 | INFO | [step 0063] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02303, 0.1606, 0.92283]
+2026-08-28 07:16:24,307 | INFO | [Stage] policy_step=0063 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:24,644 | INFO | [OpenVLA Timing] encode_ms=11.1 http_infer_ms=292.6 total_ms=307.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:24,645 | INFO | [step 0064 candidate] raw=[-0.00299, 0.0167, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, 0.00084, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:24,647 | DEBUG | [IK] positions=[0.20387, 0.96029, 0.06475, -1.42978, -0.24716, 2.31003, 1.65455] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:24,647 | INFO | [step 0064] raw=[-0.00299, 0.0167, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, 0.00084, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02333, 0.16194, 0.92282]
+2026-08-28 07:16:24,874 | INFO | [Stage] policy_step=0064 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:25,207 | INFO | [OpenVLA Timing] encode_ms=10.4 http_infer_ms=290.6 total_ms=303.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:25,208 | INFO | [step 0065 candidate] raw=[-0.00299, 0.04082, -0.00268, -0.03141, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, 0.00204, -0.00013] rot_rad=[-0.0157, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:25,210 | DEBUG | [IK] positions=[0.21349, 0.96468, 0.05995, -1.42047, -0.26044, 2.30034, 1.67919] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:25,210 | INFO | [step 0065] raw=[-0.00299, 0.04082, -0.00268, -0.03141, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, 0.00204, -0.00013] rot_rad=[-0.0157, 2e-05, -0.01223] grip=-1 target=[0.02373, 0.16383, 0.92283]
+2026-08-28 07:16:25,428 | INFO | [Stage] policy_step=0065 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:25,745 | INFO | [OpenVLA Timing] encode_ms=10.8 http_infer_ms=273.4 total_ms=287.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:25,746 | INFO | [step 0066 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1
+2026-08-28 07:16:25,748 | DEBUG | [IK] positions=[0.21073, 0.96516, 0.06079, -1.42068, -0.25847, 2.30083, 1.68724] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:25,748 | INFO | [step 0066] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.02446, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.01223] grip=-1 target=[0.02383, 0.16265, 0.92243]
+2026-08-28 07:16:25,964 | INFO | [Stage] policy_step=0066 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:26,283 | INFO | [OpenVLA Timing] encode_ms=11.0 http_infer_ms=274.2 total_ms=287.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:26,284 | INFO | [step 0067 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:26,285 | DEBUG | [IK] positions=[0.20998, 0.97178, 0.06073, -1.41708, -0.25983, 2.30439, 1.68517] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:26,286 | INFO | [step 0067] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, 6e-05] grip=-1 target=[0.02413, 0.1622, 0.91946]
+2026-08-28 07:16:26,502 | INFO | [Stage] policy_step=0067 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:26,842 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=298.1 total_ms=311.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:26,843 | INFO | [step 0068 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:26,844 | DEBUG | [IK] positions=[0.2095, 0.97563, 0.06086, -1.41301, -0.26288, 2.30717, 1.68518] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:26,844 | INFO | [step 0068] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, 6e-05] grip=-1 target=[0.02535, 0.16205, 0.91859]
+2026-08-28 07:16:27,052 | INFO | [Stage] policy_step=0068 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:27,395 | INFO | [OpenVLA Timing] encode_ms=12.4 http_infer_ms=299.5 total_ms=314.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:27,396 | INFO | [step 0069 candidate] raw=[-0.00299, 0.04082, -0.00268, -0.05872, 0.164, 0.00013, 0.0] delta_m=[-0.00015, 0.00204, -0.00013] rot_rad=[-0.02936, 0.082, 6e-05] grip=-1
+2026-08-28 07:16:27,397 | DEBUG | [IK] positions=[0.21805, 1.02402, 0.06646, -1.29745, -0.25229, 2.15723, 1.66017] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:27,397 | INFO | [step 0069] raw=[-0.00299, 0.04082, -0.00268, -0.05872, 0.164, 0.00013, 0.0] delta_m=[-0.00015, 0.00204, -0.00013] rot_rad=[-0.02936, 0.082, 6e-05] grip=-1 target=[0.02657, 0.16432, 0.92094]
+2026-08-28 07:16:27,618 | INFO | [Stage] policy_step=0069 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:27,647 | INFO | [Camera Frame] policy_step=70 frame_index=71 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:27,938 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=278.2 total_ms=291.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:27,939 | INFO | [step 0070 candidate] raw=[-0.00299, -0.00139, 0.23928, 5e-05, 4e-05, -0.03482, 0.0] delta_m=[-0.00015, -7e-05, 0.01196] rot_rad=[2e-05, 2e-05, -0.01741] grip=-1
+2026-08-28 07:16:27,942 | DEBUG | [IK] positions=[0.21361, 0.99105, 0.06864, -1.32278, -0.25466, 2.16275, 1.67743] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:27,942 | INFO | [step 0070] raw=[-0.00299, -0.00139, 0.23928, 5e-05, 4e-05, -0.03482, 0.0] delta_m=[-0.00015, -7e-05, 0.01196] rot_rad=[2e-05, 2e-05, -0.01741] grip=-1 target=[0.02807, 0.16308, 0.93459]
+2026-08-28 07:16:28,152 | INFO | [Stage] policy_step=0070 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:28,479 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=284.6 total_ms=296.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:28,479 | INFO | [step 0071 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.0827, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.04135] grip=-1
+2026-08-28 07:16:28,481 | DEBUG | [IK] positions=[0.21164, 1.00229, 0.07021, -1.31533, -0.24853, 2.15664, 1.71033] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:28,481 | INFO | [step 0071] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.0827, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.04135] grip=-1 target=[0.02626, 0.16266, 0.92919]
+2026-08-28 07:16:28,690 | INFO | [Stage] policy_step=0071 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:29,009 | INFO | [OpenVLA Timing] encode_ms=11.2 http_infer_ms=273.0 total_ms=287.9 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:29,010 | INFO | [step 0072 candidate] raw=[-0.00299, -0.04359, -0.00268, 5e-05, 4e-05, -0.09305, 0.0] delta_m=[-0.00015, -0.00218, -0.00013] rot_rad=[2e-05, 2e-05, -0.04653] grip=-1
+2026-08-28 07:16:29,011 | DEBUG | [IK] positions=[0.20656, 1.00698, 0.07166, -1.3153, -0.24232, 2.15274, 1.74232] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:29,012 | INFO | [step 0072] raw=[-0.00299, -0.04359, -0.00268, 5e-05, 4e-05, -0.09305, 0.0] delta_m=[-0.00015, -0.00218, -0.00013] rot_rad=[2e-05, 2e-05, -0.04653] grip=-1 target=[0.02434, 0.16013, 0.92563]
+2026-08-28 07:16:29,225 | INFO | [Stage] policy_step=0072 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:29,555 | INFO | [OpenVLA Timing] encode_ms=10.6 http_infer_ms=286.6 total_ms=300.2 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:29,556 | INFO | [step 0073 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01411, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00705] grip=-1
+2026-08-28 07:16:29,558 | DEBUG | [IK] positions=[0.20747, 1.01027, 0.07141, -1.31584, -0.24406, 2.15348, 1.73642] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:29,559 | INFO | [step 0073] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01411, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00705] grip=-1 target=[0.02306, 0.16013, 0.92303]
+2026-08-28 07:16:29,770 | INFO | [Stage] policy_step=0073 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:30,106 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=292.3 total_ms=305.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:30,107 | INFO | [step 0074 candidate] raw=[-0.16138, 0.14332, -0.00268, -0.07031, 4e-05, 0.00013, 0.0] delta_m=[-0.00807, 0.00717, -0.00013] rot_rad=[-0.03515, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:30,109 | DEBUG | [IK] positions=[0.23102, 1.00053, 0.06525, -1.33671, -0.2732, 2.14695, 1.77724] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:30,109 | INFO | [step 0074] raw=[-0.16138, 0.14332, -0.00268, -0.07031, 4e-05, 0.00013, 0.0] delta_m=[-0.00807, 0.00717, -0.00013] rot_rad=[-0.03515, 2e-05, 6e-05] grip=-1 target=[0.01494, 0.16731, 0.92199]
+2026-08-28 07:16:30,332 | INFO | [Stage] policy_step=0074 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:30,673 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=299.9 total_ms=312.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:30,675 | INFO | [step 0075 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01411, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00705] grip=-1
+2026-08-28 07:16:30,676 | DEBUG | [IK] positions=[0.22709, 1.0051, 0.06623, -1.33252, -0.27063, 2.14773, 1.77108] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:30,677 | INFO | [step 0075] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01411, 0.0] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00705] grip=-1 target=[0.01561, 0.16562, 0.92029]
+2026-08-28 07:16:30,901 | INFO | [Stage] policy_step=0075 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:31,239 | INFO | [OpenVLA Timing] encode_ms=10.2 http_infer_ms=293.0 total_ms=306.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:31,240 | INFO | [step 0076 candidate] raw=[-0.17458, -0.00139, -0.08333, -0.06286, 4e-05, 0.08683, 0.0] delta_m=[-0.00873, -7e-05, -0.00417] rot_rad=[-0.03143, 2e-05, 0.04342] grip=-1
+2026-08-28 07:16:31,242 | DEBUG | [IK] positions=[0.24334, 0.99084, 0.0568, -1.37702, -0.30744, 2.16861, 1.7689] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:31,242 | INFO | [step 0076] raw=[-0.17458, -0.00139, -0.08333, -0.06286, 4e-05, 0.08683, 0.0] delta_m=[-0.00873, -7e-05, -0.00417] rot_rad=[-0.03143, 2e-05, 0.04342] grip=-1 target=[0.00653, 0.16573, 0.91492]
+2026-08-28 07:16:31,451 | INFO | [Stage] policy_step=0076 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:31,773 | INFO | [OpenVLA Timing] encode_ms=11.2 http_infer_ms=276.7 total_ms=290.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:31,774 | INFO | [step 0077 candidate] raw=[-0.17458, -0.00139, -0.08333, -0.06286, 4e-05, 0.08683, 0.0] delta_m=[-0.00873, -7e-05, -0.00417] rot_rad=[-0.03143, 2e-05, 0.04342] grip=-1
+2026-08-28 07:16:31,775 | DEBUG | [IK] positions=[0.25894, 0.97897, 0.04912, -1.40866, -0.34541, 2.18183, 1.76864] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:31,775 | INFO | [step 0077] raw=[-0.17458, -0.00139, -0.08333, -0.06286, 4e-05, 0.08683, 0.0] delta_m=[-0.00873, -7e-05, -0.00417] rot_rad=[-0.03143, 2e-05, 0.04342] grip=-1 target=[0.00029, 0.1665, 0.91258]
+2026-08-28 07:16:31,989 | INFO | [Stage] policy_step=0077 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:32,312 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=277.6 total_ms=290.7 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:32,313 | INFO | [step 0078 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1
+2026-08-28 07:16:32,315 | DEBUG | [IK] positions=[0.25172, 0.99121, 0.05376, -1.38049, -0.33449, 2.16582, 1.80957] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:32,315 | INFO | [step 0078] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1 target=[0.0051, 0.16586, 0.91383]
+2026-08-28 07:16:32,546 | INFO | [Stage] policy_step=0078 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:32,871 | INFO | [OpenVLA Timing] encode_ms=9.6 http_infer_ms=284.9 total_ms=296.9 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:32,872 | INFO | [step 0079 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1
+2026-08-28 07:16:32,873 | DEBUG | [IK] positions=[0.25158, 1.00083, 0.05717, -1.36426, -0.33058, 2.15543, 1.84257] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:32,874 | INFO | [step 0079] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1 target=[0.00612, 0.168, 0.91281]
+2026-08-28 07:16:33,091 | INFO | [Stage] policy_step=0079 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:33,121 | INFO | [Camera Frame] policy_step=80 frame_index=81 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:33,416 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=281.8 total_ms=294.6 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:33,417 | INFO | [step 0080 candidate] raw=[-0.17458, -0.00139, -0.06867, -0.05458, 4e-05, 0.00013, 0.0] delta_m=[-0.00873, -7e-05, -0.00343] rot_rad=[-0.02729, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:33,418 | DEBUG | [IK] positions=[0.26635, 0.98609, 0.05089, -1.39685, -0.3584, 2.16371, 1.86605] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:33,419 | INFO | [step 0080] raw=[-0.17458, -0.00139, -0.06867, -0.05458, 4e-05, 0.00013, 0.0] delta_m=[-0.00873, -7e-05, -0.00343] rot_rad=[-0.02729, 2e-05, 6e-05] grip=-1 target=[-0.00107, 0.16968, 0.91174]
+2026-08-28 07:16:33,641 | INFO | [Stage] policy_step=0080 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:33,969 | INFO | [OpenVLA Timing] encode_ms=10.5 http_infer_ms=285.7 total_ms=299.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:33,970 | INFO | [step 0081 candidate] raw=[-0.00299, -0.00139, -0.06133, -0.00243, 4e-05, 0.0066, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[-0.00122, 2e-05, 0.0033] grip=-1
+2026-08-28 07:16:33,972 | DEBUG | [IK] positions=[0.26492, 0.9916, 0.05098, -1.38314, -0.36351, 2.16607, 1.86089] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:33,972 | INFO | [step 0081] raw=[-0.00299, -0.00139, -0.06133, -0.00243, 4e-05, 0.0066, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[-0.00122, 2e-05, 0.0033] grip=-1 target=[0.00392, 0.1696, 0.91329]
+2026-08-28 07:16:34,194 | INFO | [Stage] policy_step=0081 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:34,524 | INFO | [OpenVLA Timing] encode_ms=9.6 http_infer_ms=287.7 total_ms=300.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:34,525 | INFO | [step 0082 candidate] raw=[-0.00299, 0.01067, -0.00268, 5e-05, 4e-05, -0.10082, 0.0] delta_m=[-0.00015, 0.00053, -0.00013] rot_rad=[2e-05, 2e-05, -0.05041] grip=-1
+2026-08-28 07:16:34,526 | DEBUG | [IK] positions=[0.26322, 0.99705, 0.05495, -1.36448, -0.3551, 2.1476, 1.90011] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:34,527 | INFO | [step 0082] raw=[-0.00299, 0.01067, -0.00268, 5e-05, 4e-05, -0.10082, 0.0] delta_m=[-0.00015, 0.00053, -0.00013] rot_rad=[2e-05, 2e-05, -0.05041] grip=-1 target=[0.00569, 0.17113, 0.91563]
+2026-08-28 07:16:34,746 | INFO | [Stage] policy_step=0082 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:35,082 | INFO | [OpenVLA Timing] encode_ms=9.7 http_infer_ms=291.3 total_ms=303.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:35,083 | INFO | [step 0083 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1
+2026-08-28 07:16:35,085 | DEBUG | [IK] positions=[0.2611, 1.00987, 0.05703, -1.34725, -0.34773, 2.13624, 1.932] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:35,085 | INFO | [step 0083] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1 target=[0.0062, 0.17117, 0.91268]
+2026-08-28 07:16:35,301 | INFO | [Stage] policy_step=0083 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:35,616 | INFO | [OpenVLA Timing] encode_ms=11.1 http_infer_ms=269.5 total_ms=283.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:35,617 | INFO | [step 0084 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1
+2026-08-28 07:16:35,620 | DEBUG | [IK] positions=[0.25909, 1.01862, 0.05811, -1.33068, -0.34169, 2.12359, 1.96478] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:35,621 | INFO | [step 0084] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1 target=[0.00768, 0.17064, 0.91228]
+2026-08-28 07:16:35,843 | INFO | [Stage] policy_step=0084 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:36,179 | INFO | [OpenVLA Timing] encode_ms=11.7 http_infer_ms=292.6 total_ms=306.9 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:36,180 | INFO | [step 0085 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1
+2026-08-28 07:16:36,181 | DEBUG | [IK] positions=[0.25745, 1.02652, 0.05938, -1.31465, -0.33477, 2.11218, 1.99752] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:36,182 | INFO | [step 0085] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, -0.09952, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, -0.04976] grip=-1 target=[0.00924, 0.17075, 0.91228]
+2026-08-28 07:16:36,404 | INFO | [Stage] policy_step=0085 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:36,730 | INFO | [OpenVLA Timing] encode_ms=9.9 http_infer_ms=284.4 total_ms=297.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:36,731 | INFO | [step 0086 candidate] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, 0.02083, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, 0.01042] grip=-1
+2026-08-28 07:16:36,733 | DEBUG | [IK] positions=[0.26008, 1.02656, 0.05655, -1.31582, -0.34286, 2.11839, 1.98437] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:36,733 | INFO | [step 0086] raw=[-0.00299, -0.00139, -0.06133, 5e-05, 4e-05, 0.02083, 0.0] delta_m=[-0.00015, -7e-05, -0.00307] rot_rad=[2e-05, 2e-05, 0.01042] grip=-1 target=[0.01045, 0.17045, 0.91225]
+2026-08-28 07:16:36,954 | INFO | [Stage] policy_step=0086 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:37,274 | INFO | [OpenVLA Timing] encode_ms=10.6 http_infer_ms=273.7 total_ms=287.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:37,275 | INFO | [step 0087 candidate] raw=[-0.00299, -0.00139, -0.10533, -0.06783, 0.07074, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00527] rot_rad=[-0.03391, 0.03537, 6e-05] grip=-1
+2026-08-28 07:16:37,277 | DEBUG | [IK] positions=[0.27236, 1.06531, 0.05264, -1.24514, -0.35208, 2.04131, 1.98135] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:37,277 | INFO | [step 0087] raw=[-0.00299, -0.00139, -0.10533, -0.06783, 0.07074, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00527] rot_rad=[-0.03391, 0.03537, 6e-05] grip=-1 target=[0.01132, 0.17003, 0.91001]
+2026-08-28 07:16:37,488 | INFO | [Stage] policy_step=0087 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:37,837 | INFO | [OpenVLA Timing] encode_ms=10.1 http_infer_ms=303.4 total_ms=316.3 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:37,838 | INFO | [step 0088 candidate] raw=[-0.00299, -0.00139, 0.07797, 5e-05, 0.00907, -0.01411, 0.99608] delta_m=[-0.00015, -7e-05, 0.0039] rot_rad=[2e-05, 0.00453, -0.00705] grip=+1
+2026-08-28 07:16:37,839 | DEBUG | [IK] positions=[0.27151, 1.04578, 0.05282, -1.25652, -0.35108, 2.04012, 1.98504] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:37,840 | INFO | [step 0088] raw=[-0.00299, -0.00139, 0.07797, 5e-05, 0.00907, -0.01411, 0.99608] delta_m=[-0.00015, -7e-05, 0.0039] rot_rad=[2e-05, 0.00453, -0.00705] grip=+1 target=[0.01281, 0.17009, 0.91921]
+2026-08-28 07:16:38,066 | INFO | [Stage] policy_step=0088 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:38,375 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=266.7 total_ms=279.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:38,376 | INFO | [step 0089 candidate] raw=[-0.00299, -0.00139, 0.07797, 5e-05, 0.00907, -0.0167, 0.99608] delta_m=[-0.00015, -7e-05, 0.0039] rot_rad=[2e-05, 0.00453, -0.00835] grip=+1
+2026-08-28 07:16:38,377 | DEBUG | [IK] positions=[0.26969, 1.04339, 0.05301, -1.2575, -0.34021, 2.03728, 1.98495] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:38,377 | INFO | [step 0089] raw=[-0.00299, -0.00139, 0.07797, 5e-05, 0.00907, -0.0167, 0.99608] delta_m=[-0.00015, -7e-05, 0.0039] rot_rad=[2e-05, 0.00453, -0.00835] grip=+1 target=[0.01213, 0.17008, 0.92008]
+2026-08-28 07:16:38,657 | INFO | [Stage] policy_step=0089 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:38,686 | INFO | [Camera Frame] policy_step=90 frame_index=91 rgb_shape=(480, 640, 3) depth_shape=(480, 640) camera_position=[0.658613, 0.0, 1.61035] flip=True rotate_180=False
+2026-08-28 07:16:38,989 | INFO | [OpenVLA Timing] encode_ms=9.7 http_infer_ms=289.9 total_ms=302.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:38,990 | INFO | [step 0090 candidate] raw=[-0.00299, 0.04082, -0.00268, 5e-05, 4e-05, -0.09952, 0.99608] delta_m=[-0.00015, 0.00204, -0.00013] rot_rad=[2e-05, 2e-05, -0.04976] grip=+1
+2026-08-28 07:16:38,991 | DEBUG | [IK] positions=[0.2678, 1.05814, 0.05386, -1.23799, -0.31415, 2.02754, 2.01496] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:38,992 | INFO | [step 0090] raw=[-0.00299, 0.04082, -0.00268, 5e-05, 4e-05, -0.09952, 0.99608] delta_m=[-0.00015, 0.00204, -0.00013] rot_rad=[2e-05, 2e-05, -0.04976] grip=+1 target=[0.01173, 0.17218, 0.9162]
+2026-08-28 07:16:39,211 | INFO | [Stage] policy_step=0090 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:39,525 | INFO | [OpenVLA Timing] encode_ms=10.9 http_infer_ms=271.1 total_ms=284.5 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:39,526 | INFO | [step 0091 candidate] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01411, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00705] grip=+1
+2026-08-28 07:16:39,528 | DEBUG | [IK] positions=[0.26704, 1.05721, 0.05117, -1.24108, -0.31506, 2.03217, 2.00803] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:39,528 | INFO | [step 0091] raw=[-0.00299, -0.00139, -0.00268, 5e-05, 4e-05, -0.01411, 0.99608] delta_m=[-0.00015, -7e-05, -0.00013] rot_rad=[2e-05, 2e-05, -0.00705] grip=+1 target=[0.01217, 0.17014, 0.91573]
+2026-08-28 07:16:39,748 | INFO | [Stage] policy_step=0091 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:40,071 | INFO | [OpenVLA Timing] encode_ms=10.7 http_infer_ms=276.2 total_ms=289.4 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:40,072 | INFO | [Close Transition] 5/6 at policy step 92
+2026-08-28 07:16:40,072 | INFO | [step 0092 candidate] raw=[-0.00299, -0.00139, -0.10533, -0.06783, 0.07074, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00527] rot_rad=[-0.03391, 0.03537, 6e-05] grip=-1
+2026-08-28 07:16:40,073 | INFO | [Online Close Approach] step=92; keeping gripper OPEN until the predicted target settles
+2026-08-28 07:16:40,074 | DEBUG | [IK] positions=[0.27866, 1.10505, 0.04691, -1.16332, -0.32247, 1.95792, 2.00281] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:40,074 | INFO | [step 0092] raw=[-0.00299, -0.00139, -0.10533, -0.06783, 0.07074, 0.00013, 0.0] delta_m=[-0.00015, -7e-05, -0.00527] rot_rad=[-0.03391, 0.03537, 6e-05] grip=-1 target=[0.01245, 0.16989, 0.91053]
+2026-08-28 07:16:40,278 | DEBUG | [IK] positions=[0.2803, 1.10575, 0.0446, -1.1619, -0.3202, 1.95667, 2.00324] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:40,300 | INFO | [Close Approach] target=[0.012454, 0.169891, 0.910528] achieved=[0.014428, 0.170068, 0.915518] position_error=0.00537 m rotation_error=0.697 deg steps=60
+2026-08-28 07:16:40,917 | INFO | [Startup Gripper] requested=CLOSED width=0.0000 measured_fingers=[-6.6e-05, -1.2e-05]
+2026-08-28 07:16:40,917 | INFO | [Online Gripper] CLOSE applied after approach; position_error=0.00537 m rotation_error=0.697 deg
+2026-08-28 07:16:40,918 | INFO | [Grasp Diagnostic] phase=after_close_motion step=92 panda_hand=[0.032766, 0.202829, 1.008307] right_gripper=[0.014703, 0.169927, 0.915619] bowl=[-0.028205, 0.089063, 0.897922] right_bowl_distance=0.0932 m hand_bowl_distance=0.1698 m finger_q=[-6.6e-05, -1.2e-05] grasp=closed_on_empty_space bindable_collision_prims=0 instanced_collision_prims=2 contact_material_bindings=2 contact_material=/World/Materials/OpenVLAFrankaFingerHighFriction
+2026-08-28 07:16:40,918 | INFO | [Grasp Diagnostic] gripper contact material bound paths=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+2026-08-28 07:16:40,924 | INFO | [Stage] policy_step=0092 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:41,252 | INFO | [OpenVLA Timing] encode_ms=9.7 http_infer_ms=283.5 total_ms=296.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:41,253 | INFO | [step 0093 candidate] raw=[-0.00299, -0.00139, 0.17329, 5e-05, 4e-05, -0.0167, 0.99608] delta_m=[-0.00015, -7e-05, 0.00866] rot_rad=[2e-05, 2e-05, -0.00835] grip=+1
+2026-08-28 07:16:41,255 | DEBUG | [IK] positions=[0.28103, 1.08313, 0.04427, -1.1664, -0.32056, 1.94001, 2.00702] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:41,256 | INFO | [step 0093] raw=[-0.00299, -0.00139, 0.17329, 5e-05, 4e-05, -0.0167, 0.99608] delta_m=[-0.00015, -7e-05, 0.00866] rot_rad=[2e-05, 2e-05, -0.00835] grip=+1 target=[0.01456, 0.16986, 0.92429]
+2026-08-28 07:16:41,467 | INFO | [Stage] policy_step=0093 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:41,779 | INFO | [OpenVLA Timing] encode_ms=9.8 http_infer_ms=271.1 total_ms=284.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:41,780 | INFO | [Close Transition] 6/6 at policy step 94
+2026-08-28 07:16:41,781 | INFO | [step 0094 candidate] raw=[-0.00299, 0.05891, 0.07797, -0.02396, -0.03455, -0.10858, 0.0] delta_m=[-0.00015, 0.00295, 0.0039] rot_rad=[-0.01198, -0.01728, -0.05429] grip=-1
+2026-08-28 07:16:41,781 | INFO | [Online Close Approach] step=94; keeping gripper OPEN until the predicted target settles
+2026-08-28 07:16:41,783 | DEBUG | [IK] positions=[0.28466, 1.08483, 0.04358, -1.16577, -0.31058, 1.94319, 2.06272] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:41,783 | INFO | [step 0094] raw=[-0.00299, 0.05891, 0.07797, -0.02396, -0.03455, -0.10858, 0.0] delta_m=[-0.00015, 0.00295, 0.0039] rot_rad=[-0.01198, -0.01728, -0.05429] grip=-1 target=[0.01362, 0.17355, 0.92308]
+2026-08-28 07:16:41,997 | DEBUG | [IK] positions=[0.28621, 1.08483, 0.04123, -1.16571, -0.30835, 1.94338, 2.06151] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:42,019 | INFO | [Close Approach] target=[0.013624, 0.173546, 0.923083] achieved=[0.013311, 0.173137, 0.918928] position_error=0.00419 m rotation_error=0.745 deg steps=60
+2026-08-28 07:16:42,637 | INFO | [Startup Gripper] requested=CLOSED width=0.0000 measured_fingers=[1e-06, 2e-06]
+2026-08-28 07:16:42,637 | INFO | [Online Gripper] CLOSE applied after approach; position_error=0.00419 m rotation_error=0.745 deg
+2026-08-28 07:16:42,638 | INFO | [Grasp Diagnostic] phase=after_close_motion step=94 panda_hand=[0.030641, 0.205338, 1.01142] right_gripper=[0.011349, 0.173203, 0.91871] bowl=[-0.033852, 0.089281, 0.897913] right_bowl_distance=0.0976 m hand_bowl_distance=0.1747 m finger_q=[1e-06, 2e-06] grasp=closed_on_empty_space bindable_collision_prims=0 instanced_collision_prims=2 contact_material_bindings=2 contact_material=/World/Materials/OpenVLAFrankaFingerHighFriction
+2026-08-28 07:16:42,638 | INFO | [Grasp Diagnostic] gripper contact material bound paths=['/World/Franka/panda_leftfinger', '/World/Franka/panda_rightfinger']
+2026-08-28 07:16:42,645 | INFO | [Stage] policy_step=0094 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:42,984 | INFO | [OpenVLA Timing] encode_ms=10.0 http_infer_ms=295.7 total_ms=308.1 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:42,984 | INFO | [step 0095 candidate] raw=[-0.04258, 0.23376, -0.00268, -0.0372, 4e-05, 0.00013, 0.0] delta_m=[-0.00213, 0.01169, -0.00013] rot_rad=[-0.0186, 2e-05, 6e-05] grip=-1
+2026-08-28 07:16:42,986 | DEBUG | [IK] positions=[0.30839, 1.10588, 0.04034, -1.13841, -0.3163, 1.91758, 2.08363] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:42,986 | INFO | [step 0095] raw=[-0.04258, 0.23376, -0.00268, -0.0372, 4e-05, 0.00013, 0.0] delta_m=[-0.00213, 0.01169, -0.00013] rot_rad=[-0.0186, 2e-05, 6e-05] grip=-1 target=[0.00923, 0.18489, 0.9186]
+2026-08-28 07:16:43,209 | INFO | [Stage] policy_step=0095 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:43,537 | INFO | [OpenVLA Timing] encode_ms=11.8 http_infer_ms=279.5 total_ms=294.0 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:43,538 | INFO | [step 0096 candidate] raw=[-0.02938, -0.00139, -0.08333, 5e-05, 4e-05, -0.03611, 0.0] delta_m=[-0.00147, -7e-05, -0.00417] rot_rad=[2e-05, 2e-05, -0.01805] grip=-1
+2026-08-28 07:16:43,539 | DEBUG | [IK] positions=[0.30237, 1.1124, 0.03629, -1.14261, -0.30944, 1.92275, 2.09688] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:43,540 | INFO | [step 0096] raw=[-0.02938, -0.00139, -0.08333, 5e-05, 4e-05, -0.03611, 0.0] delta_m=[-0.00147, -7e-05, -0.00417] rot_rad=[2e-05, 2e-05, -0.01805] grip=-1 target=[0.00783, 0.17895, 0.91246]
+2026-08-28 07:16:43,754 | INFO | [Stage] policy_step=0096 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:44,071 | INFO | [OpenVLA Timing] encode_ms=9.5 http_infer_ms=276.0 total_ms=288.2 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:44,072 | INFO | [step 0097 candidate] raw=[-0.00299, -0.00139, 0.07797, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, 0.0039] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1
+2026-08-28 07:16:44,074 | DEBUG | [IK] positions=[0.30208, 1.10201, 0.03439, -1.14143, -0.30845, 1.91362, 2.10282] indices=[0, 1, 2, 3, 4, 5, 6]
+2026-08-28 07:16:44,075 | INFO | [step 0097] raw=[-0.00299, -0.00139, 0.07797, 5e-05, 4e-05, -0.02446, 0.99608] delta_m=[-0.00015, -7e-05, 0.0039] rot_rad=[2e-05, 2e-05, -0.01223] grip=+1 target=[0.01005, 0.17791, 0.91998]
+2026-08-28 07:16:44,296 | INFO | [Stage] policy_step=0097 phase=policy_step level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:44,610 | INFO | [OpenVLA Timing] encode_ms=10.3 http_infer_ms=272.7 total_ms=285.8 input_shape=(480, 640, 3) policy_shape=(224, 224, 3)
+2026-08-28 07:16:44,611 | ERROR | [SAFE STOP] close transitions exceeded the limit: 7 > 6 at policy step 98. The gripper is cycling without securing the object; ending the episode instead of continuing to disturb the scene.
+2026-08-27T22:16:44Z [74,241ms] [Error] [OpenVLAIsaacRunner] [SAFE STOP] close transitions exceeded the limit: 7 > 6 at policy step 98. The gripper is cycling without securing the object; ending the episode instead of continuing to disturb the scene.
+2026-08-28 07:16:44,611 | INFO | [Episode End Pose] target_bowl | position=[-0.033852, 0.089281, 0.897913] | orientation_wxyz=[0.886858, -8.7e-05, -0.000444, 0.462043] | xy_displacement_from_spawn=0.11661 m
+2026-08-28 07:16:44,611 | INFO | [Episode End Pose] distractor_bowl | position=[-0.188749, 0.320379, 0.89784] | orientation_wxyz=[0.707101, -0.000215, -0.000398, 0.707112] | xy_displacement_from_spawn=0.00002 m
+2026-08-28 07:16:44,611 | INFO | [Episode End Pose] plate | position=[0.071607, 0.135677, 0.917619] | orientation_wxyz=[0.964049, -0.139933, -0.166958, 0.15216] | xy_displacement_from_spawn=0.07185 m
+2026-08-28 07:16:44,612 | INFO | [Episode End Pose] ramekin | position=[-0.196365, 0.188702, 0.898435] | orientation_wxyz=[0.705506, 0.007529, 0.017849, 0.708439] | xy_displacement_from_spawn=0.00111 m
+2026-08-28 07:16:44,612 | INFO | [Episode End Pose] cookies | position=[0.057451, 0.026296, 0.910294] | orientation_wxyz=[0.707011, 0.002802, 0.002649, 0.707192] | xy_displacement_from_spawn=0.00043 m
+2026-08-28 07:16:44,621 | INFO | [Stage] policy_step=0097 phase=final_observation level=4 S1=pass S2=pass S3=pass S4=pass S5=unknown S6=unknown S7=unknown S8=unknown S9=unknown S10=unknown
+2026-08-28 07:16:45,151 | ERROR | [RESULT] online stopped before exhausting the requested episode; task=0 processed_steps=99 applied_steps=98 ik_failures=0 requested_steps=220
+2026-08-27T22:16:45Z [74,782ms] [Error] [OpenVLAIsaacRunner] [RESULT] online stopped before exhausting the requested episode; task=0 processed_steps=99 applied_steps=98 ik_failures=0 requested_steps=220
+2026-08-28 07:16:45,151 | ERROR | [FAILURE] task=0 status=stopped reason=episode did not complete
+2026-08-27T22:16:45Z [74,782ms] [Error] [OpenVLAIsaacRunner] [FAILURE] task=0 status=stopped reason=episode did not complete
+2026-08-27T22:16:45Z [74,991ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+[75.184s] Simulation App Shutting Down
